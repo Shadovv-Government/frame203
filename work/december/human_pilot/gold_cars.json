@@ -1,0 +1,4086 @@
+[
+  {
+    "data": {
+      "id": "img_new_0004",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Heavy_rain%2C_Connemara_National_Park_Visitor_Centre_Car_Park_-_geograph.org.uk_-_5994439.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0004_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 681,
+            "value": {
+              "x": 82.536,
+              "y": 53.64,
+              "width": 17.358000000000008,
+              "height": 46.36,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0004_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 681,
+            "image_rotation": 0,
+            "value": {
+              "x": 82.536,
+              "y": 53.64,
+              "width": 17.358000000000008,
+              "height": 46.36,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0004_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 681,
+            "value": {
+              "x": 71.676,
+              "y": 51.905,
+              "width": 6.017000000000006,
+              "height": 5.713999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0004_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 681,
+            "value": {
+              "x": 83.263,
+              "y": 53.61900000000001,
+              "width": 8.918000000000003,
+              "height": 11.774999999999991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0004_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 681,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.263,
+              "y": 53.61900000000001,
+              "width": 8.918000000000003,
+              "height": 11.774999999999991,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0004_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 681,
+            "value": {
+              "x": 83.933,
+              "y": 48.931999999999995,
+              "width": 6.550000000000001,
+              "height": 9.225000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0004_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 681,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.933,
+              "y": 48.931999999999995,
+              "width": 6.550000000000001,
+              "height": 9.225000000000005,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0006",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gedee_Car_Museum-Indian_Cars_Section-WUS-05384.jpg/1280px-Gedee_Car_Museum-Indian_Cars_Section-WUS-05384.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0006_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 15.828000000000001,
+              "y": 10.32,
+              "width": 70.471,
+              "height": 83.62,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0006_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 73.516,
+              "y": 5.556,
+              "width": 8.78,
+              "height": 5.079000000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0006_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 682,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.516,
+              "y": 5.556,
+              "width": 8.78,
+              "height": 5.079000000000001,
+              "rotation": 0,
+              "choices": [
+                "depiction"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0008",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/I75S_TN_2_%28cropped%29.jpg/1280px-I75S_TN_2_%28cropped%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0008_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 477,
+            "value": {
+              "x": 17.387,
+              "y": 70.676,
+              "width": 11.212000000000003,
+              "height": 13.252999999999993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0008_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 477,
+            "value": {
+              "x": 61.22,
+              "y": 69.535,
+              "width": 6.311,
+              "height": 9.748000000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0008_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 477,
+            "value": {
+              "x": 51.43299999999999,
+              "y": 69.07600000000001,
+              "width": 4.04500000000001,
+              "height": 6.702999999999992,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0008_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 477,
+            "value": {
+              "x": 59.055,
+              "y": 68.21199999999999,
+              "width": 2.137,
+              "height": 4.590000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0008_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 477,
+            "value": {
+              "x": 53.324000000000005,
+              "y": 66.869,
+              "width": 5.658999999999992,
+              "height": 5.801999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0008_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 477,
+            "image_rotation": 0,
+            "value": {
+              "x": 53.324000000000005,
+              "y": 66.869,
+              "width": 5.658999999999992,
+              "height": 5.801999999999996,
+              "rotation": 0,
+              "choices": [
+                "group_of"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0009",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Cars_light_up_the_rain.JPG/1280px-Cars_light_up_the_rain.JPG"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0009_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 684,
+            "value": {
+              "x": 15.687999999999999,
+              "y": 29.497,
+              "width": 36.869,
+              "height": 35.016,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0009_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 684,
+            "value": {
+              "x": 61.57,
+              "y": 28.577,
+              "width": 21.706999999999997,
+              "height": 20.443999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0009_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 684,
+            "value": {
+              "x": 3.743,
+              "y": 25.651000000000003,
+              "width": 22.179000000000002,
+              "height": 13.966999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0009_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 684,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.743,
+              "y": 25.651000000000003,
+              "width": 22.179000000000002,
+              "height": 13.966999999999995,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0009_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 684,
+            "value": {
+              "x": -0.0,
+              "y": 25.873,
+              "width": 11.875,
+              "height": 22.697999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0009_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 684,
+            "image_rotation": 0,
+            "value": {
+              "x": -0.0,
+              "y": 25.873,
+              "width": 11.875,
+              "height": 22.697999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "truncated"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0012",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/HK_Jordan_%E4%BD%90%E6%95%A6_%E5%BB%9F%E8%A1%97_Temple_Street_night_carpark_Mercedes-Benz_Apr-2013.jpg/1280px-HK_Jordan_%E4%BD%90%E6%95%A6_%E5%BB%9F%E8%A1%97_Temple_Street_night_carpark_Mercedes-Benz_Apr-2013.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0012_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 42.667,
+              "y": 40.593,
+              "width": 55.777,
+              "height": 49.629,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0012_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 83.776,
+              "y": 35.699999999999996,
+              "width": 16.163000000000004,
+              "height": 19.03,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0012_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 83.776,
+              "y": 35.699999999999996,
+              "width": 16.163000000000004,
+              "height": 19.03,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "truncated"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0013",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9978.jpg/1280px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9978.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0013_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 819,
+            "value": {
+              "x": 23.615,
+              "y": 29.360000000000003,
+              "width": 60.96900000000001,
+              "height": 47.492,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0017",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%BF%85%E5%88%97%E8%80%85%E5%A3%AB%E8%A1%97_Bridges_Street_night_%E6%B3%95%E6%8B%89%E5%88%A9_Ferrari_white_racing_car_OPPA_May_2017_IX1_02.jpg/1280px-HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%BF%85%E5%88%97%E8%80%85%E5%A3%AB%E8%A1%97_Bridges_Street_night_%E6%B3%95%E6%8B%89%E5%88%A9_Ferrari_white_racing_car_OPPA_May_2017_IX1_02.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0017_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 684,
+            "value": {
+              "x": 18.643,
+              "y": 36.508,
+              "width": 66.369,
+              "height": 57.032,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0018",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HK_%E4%BD%90%E6%95%A6_Jordan_%E5%AF%B6%E9%9D%88%E8%A1%97_Bowring_Street_%E5%AE%98%E6%B6%8C%E8%A1%97_Kwun_Chung_Street_red_BMW_car_parking_night_October_2022_Px3.jpg/1280px-HK_%E4%BD%90%E6%95%A6_Jordan_%E5%AF%B6%E9%9D%88%E8%A1%97_Bowring_Street_%E5%AE%98%E6%B6%8C%E8%A1%97_Kwun_Chung_Street_red_BMW_car_parking_night_October_2022_Px3.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0018_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 32.425,
+              "y": 52.615,
+              "width": 62.198,
+              "height": 44.260999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 0.048,
+              "y": 50.592000000000006,
+              "width": 25.292,
+              "height": 10.985,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.048,
+              "y": 50.592000000000006,
+              "width": 25.292,
+              "height": 10.985,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 21.695999999999998,
+              "y": 48.603,
+              "width": 18.316,
+              "height": 8.744000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 21.695999999999998,
+              "y": 48.603,
+              "width": 18.316,
+              "height": 8.744000000000002,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 38.504,
+              "y": 48.54,
+              "width": 10.611999999999998,
+              "height": 6.229999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 38.504,
+              "y": 48.54,
+              "width": 10.611999999999998,
+              "height": 6.229999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 48.637,
+              "y": 49.468,
+              "width": 5.449999999999994,
+              "height": 3.917000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 48.637,
+              "y": 49.468,
+              "width": 5.449999999999994,
+              "height": 3.917000000000004,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 52.443,
+              "y": 48.57,
+              "width": 6.33800000000001,
+              "height": 3.964000000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.443,
+              "y": 48.57,
+              "width": 6.33800000000001,
+              "height": 3.964000000000001,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_6",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 59.172000000000004,
+              "y": 47.36,
+              "width": 7.001000000000001,
+              "height": 4.781999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_7",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 66.141,
+              "y": 49.145,
+              "width": 20.138999999999996,
+              "height": 8.246999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_7",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 66.141,
+              "y": 49.145,
+              "width": 20.138999999999996,
+              "height": 8.246999999999998,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_8",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 68.931,
+              "y": 47.617,
+              "width": 14.115,
+              "height": 4.044999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0018_8",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.931,
+              "y": 47.617,
+              "width": 14.115,
+              "height": 4.044999999999998,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0021",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Route_sign_at_the_Schiphol_parking_lot%2C_Schiphol_%282019%29_02.jpg/1280px-Route_sign_at_the_Schiphol_parking_lot%2C_Schiphol_%282019%29_02.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0021_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 72.099,
+              "y": 73.72,
+              "width": 19.314999999999994,
+              "height": 23.377000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 56.869,
+              "y": 70.455,
+              "width": 6.440000000000001,
+              "height": 10.08,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 49.921,
+              "y": 71.41,
+              "width": 6.5020000000000024,
+              "height": 8.832000000000006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 576,
+            "image_rotation": 0,
+            "value": {
+              "x": 49.921,
+              "y": 71.41,
+              "width": 6.5020000000000024,
+              "height": 8.832000000000006,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 34.02,
+              "y": 71.936,
+              "width": 17.741999999999997,
+              "height": 22.604999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 22.606,
+              "y": 73.60900000000001,
+              "width": 14.395,
+              "height": 13.264999999999993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 576,
+            "image_rotation": 0,
+            "value": {
+              "x": 22.606,
+              "y": 73.60900000000001,
+              "width": 14.395,
+              "height": 13.264999999999993,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 20.383000000000003,
+              "y": 73.1,
+              "width": 3.6589999999999985,
+              "height": 5.730999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 576,
+            "image_rotation": 0,
+            "value": {
+              "x": 20.383000000000003,
+              "y": 73.1,
+              "width": 3.6589999999999985,
+              "height": 5.730999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_6",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 3.689,
+              "y": 72.71,
+              "width": 16.994999999999997,
+              "height": 14.203,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_6",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 576,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.689,
+              "y": 72.71,
+              "width": 16.994999999999997,
+              "height": 14.203,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_7",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 0.021,
+              "y": 74.59400000000001,
+              "width": 4.938,
+              "height": 14.032999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_7",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 576,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.021,
+              "y": 74.59400000000001,
+              "width": 4.938,
+              "height": 14.032999999999996,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_8",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 576,
+            "value": {
+              "x": 72.041,
+              "y": 73.35199999999999,
+              "width": 7.313000000000002,
+              "height": 8.456000000000008,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0021_8",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 576,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.041,
+              "y": 73.35199999999999,
+              "width": 7.313000000000002,
+              "height": 8.456000000000008,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0022",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Rural_traffic_jam_near_Arderra_-_geograph.org.uk_-_1479806.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0022_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 0.06,
+              "y": 45.189,
+              "width": 19.917,
+              "height": 17.196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0022_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 640,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.06,
+              "y": 45.189,
+              "width": 19.917,
+              "height": 17.196,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0023",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Shopping_carts_littered_across_a_store_parking_lot_in_El_Monte%2C_USA.jpg/1280px-Shopping_carts_littered_across_a_store_parking_lot_in_El_Monte%2C_USA.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0023_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 0.0,
+              "y": 42.314,
+              "width": 15.264,
+              "height": 8.408,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 42.314,
+              "width": 15.264,
+              "height": 8.408,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 12.631,
+              "y": 42.38,
+              "width": 14.029,
+              "height": 6.7730000000000015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 12.631,
+              "y": 42.38,
+              "width": 14.029,
+              "height": 6.7730000000000015,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 25.471,
+              "y": 42.746,
+              "width": 14.795000000000002,
+              "height": 5.219000000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 25.471,
+              "y": 42.746,
+              "width": 14.795000000000002,
+              "height": 5.219000000000001,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 85.336,
+              "y": 39.579,
+              "width": 6.921999999999995,
+              "height": 3.9550000000000027,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.336,
+              "y": 39.579,
+              "width": 6.921999999999995,
+              "height": 3.9550000000000027,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 42.882999999999996,
+              "y": 40.39,
+              "width": 7.283999999999996,
+              "height": 1.8840000000000023,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 42.882999999999996,
+              "y": 40.39,
+              "width": 7.283999999999996,
+              "height": 1.8840000000000023,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 61.88,
+              "y": 39.606,
+              "width": 3.0079999999999996,
+              "height": 0.9759999999999991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 61.88,
+              "y": 39.606,
+              "width": 3.0079999999999996,
+              "height": 0.9759999999999991,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_6",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 65.847,
+              "y": 39.518,
+              "width": 3.1889999999999974,
+              "height": 0.7750000000000035,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_6",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 65.847,
+              "y": 39.518,
+              "width": 3.1889999999999974,
+              "height": 0.7750000000000035,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_7",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 18.561,
+              "y": 40.583999999999996,
+              "width": 5.993000000000001,
+              "height": 1.253000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_7",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 18.561,
+              "y": 40.583999999999996,
+              "width": 5.993000000000001,
+              "height": 1.253000000000004,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_8",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 768,
+            "original_height": 1024,
+            "value": {
+              "x": 8.457,
+              "y": 41.113,
+              "width": 9.248999999999999,
+              "height": 1.5600000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0023_8",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 768,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 8.457,
+              "y": 41.113,
+              "width": 9.248999999999999,
+              "height": 1.5600000000000003,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0026",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/HK_Sai_Ying_Pun_Des_Voeux_Road_West_Water_Street_traffic_jam_due_to_illegal_car_parking_October_2020_SS2_05.jpg/1280px-HK_Sai_Ying_Pun_Des_Voeux_Road_West_Water_Street_traffic_jam_due_to_illegal_car_parking_October_2020_SS2_05.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0026_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 31.096,
+              "y": 53.518,
+              "width": 39.33599999999999,
+              "height": 18.974000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0027",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/HK_Sai_Ying_Pun_Des_Voeux_Road_West_Water_Street_traffic_jam_due_to_illegal_car_parking_October_2020_SS2_12.jpg/1280px-HK_Sai_Ying_Pun_Des_Voeux_Road_West_Water_Street_traffic_jam_due_to_illegal_car_parking_October_2020_SS2_12.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0027_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 52.382,
+              "y": 60.231,
+              "width": 9.658,
+              "height": 10.604999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0027_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.382,
+              "y": 60.231,
+              "width": 9.658,
+              "height": 10.604999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0032",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Snow-covered_cars%2C_Belfast_-_geograph.org.uk_-_2199551.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0032_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 823,
+            "original_height": 480,
+            "value": {
+              "x": 49.324,
+              "y": 20.466,
+              "width": 50.371,
+              "height": 79.084,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 823,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 49.324,
+              "y": 20.466,
+              "width": 50.371,
+              "height": 79.084,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 823,
+            "original_height": 480,
+            "value": {
+              "x": 51.175000000000004,
+              "y": 19.394,
+              "width": 13.727,
+              "height": 22.155,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 823,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 51.175000000000004,
+              "y": 19.394,
+              "width": 13.727,
+              "height": 22.155,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "group_of"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 823,
+            "original_height": 480,
+            "value": {
+              "x": 47.291,
+              "y": 17.582,
+              "width": 6.102999999999997,
+              "height": 9.957999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 823,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.291,
+              "y": 17.582,
+              "width": 6.102999999999997,
+              "height": 9.957999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 823,
+            "original_height": 480,
+            "value": {
+              "x": 50.40599999999999,
+              "y": 17.26,
+              "width": 11.384000000000006,
+              "height": 12.804000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0032_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 823,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 50.40599999999999,
+              "y": 17.26,
+              "width": 11.384000000000006,
+              "height": 12.804000000000002,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0033",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Line_of_Cars_in_Snow%2C_Seattle_%285202652501%29.jpg/1280px-Line_of_Cars_in_Snow%2C_Seattle_%285202652501%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0033_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 67.857,
+              "y": 59.524,
+              "width": 32.143,
+              "height": 22.697999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.857,
+              "y": 59.524,
+              "width": 32.143,
+              "height": 22.697999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 47.857,
+              "y": 57.937000000000005,
+              "width": 31.905,
+              "height": 18.411999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.857,
+              "y": 57.937000000000005,
+              "width": 31.905,
+              "height": 18.411999999999995,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 31.667,
+              "y": 60.476,
+              "width": 18.333,
+              "height": 10.159000000000006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 31.667,
+              "y": 60.476,
+              "width": 18.333,
+              "height": 10.159000000000006,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 24.762,
+              "y": 57.937000000000005,
+              "width": 18.570999999999998,
+              "height": 10.475999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.762,
+              "y": 57.937000000000005,
+              "width": 18.570999999999998,
+              "height": 10.475999999999996,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 17.327,
+              "y": 57.35,
+              "width": 11.810999999999996,
+              "height": 8.392999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 17.327,
+              "y": 57.35,
+              "width": 11.810999999999996,
+              "height": 8.392999999999995,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 12.135,
+              "y": 59.887,
+              "width": 5.197,
+              "height": 4.156000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 12.135,
+              "y": 59.887,
+              "width": 5.197,
+              "height": 4.156000000000004,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_6",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 683,
+            "original_height": 1024,
+            "value": {
+              "x": 9.504999999999999,
+              "y": 58.631,
+              "width": 8.718,
+              "height": 4.886999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0033_6",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 683,
+            "original_height": 1024,
+            "image_rotation": 0,
+            "value": {
+              "x": 9.504999999999999,
+              "y": 58.631,
+              "width": 8.718,
+              "height": 4.886999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0034",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Used_cars_at_Royal_Moore_on_TV_Highway_covered_in_snow_-_Hillsboro%2C_Oregon.JPG/1280px-Used_cars_at_Royal_Moore_on_TV_Highway_covered_in_snow_-_Hillsboro%2C_Oregon.JPG"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0034_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 4.732,
+              "y": 46.394999999999996,
+              "width": 35.11,
+              "height": 25.749,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.732,
+              "y": 46.394999999999996,
+              "width": 35.11,
+              "height": 25.749,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 48.867,
+              "y": 60.181,
+              "width": 24.445,
+              "height": 13.418000000000008,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 48.867,
+              "y": 60.181,
+              "width": 24.445,
+              "height": 13.418000000000008,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 84.924,
+              "y": 61.011,
+              "width": 9.092999999999996,
+              "height": 5.596999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.924,
+              "y": 61.011,
+              "width": 9.092999999999996,
+              "height": 5.596999999999996,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 77.278,
+              "y": 60.467999999999996,
+              "width": 12.268999999999997,
+              "height": 6.613000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 77.278,
+              "y": 60.467999999999996,
+              "width": 12.268999999999997,
+              "height": 6.613000000000002,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 69.839,
+              "y": 60.997,
+              "width": 11.121000000000002,
+              "height": 5.879999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 69.839,
+              "y": 60.997,
+              "width": 11.121000000000002,
+              "height": 5.879999999999996,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 68.011,
+              "y": 60.986,
+              "width": 5.686000000000002,
+              "height": 5.603000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.011,
+              "y": 60.986,
+              "width": 5.686000000000002,
+              "height": 5.603000000000002,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_6",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 92.89,
+              "y": 63.6,
+              "width": 4.797000000000007,
+              "height": 7.879000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_6",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 92.89,
+              "y": 63.6,
+              "width": 4.797000000000007,
+              "height": 7.879000000000003,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_7",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 730,
+            "value": {
+              "x": 35.399,
+              "y": 58.730000000000004,
+              "width": 14.249999999999996,
+              "height": 11.746,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0034_7",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 730,
+            "image_rotation": 0,
+            "value": {
+              "x": 35.399,
+              "y": 58.730000000000004,
+              "width": 14.249999999999996,
+              "height": 11.746,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "group_of"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0036",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Parade_Place_covered_in_snow_January_2026_car.jpg/1280px-Parade_Place_covered_in_snow_January_2026_car.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0036_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 0.0,
+              "y": 42.602000000000004,
+              "width": 57.93899999999999,
+              "height": 49.31,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 42.602000000000004,
+              "width": 57.93899999999999,
+              "height": 49.31,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 52.003,
+              "y": 44.446000000000005,
+              "width": 16.064,
+              "height": 19.307999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 52.003,
+              "y": 44.446000000000005,
+              "width": 16.064,
+              "height": 19.307999999999996,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 0.0,
+              "y": 45.627,
+              "width": 17.49,
+              "height": 15.967999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 45.627,
+              "width": 17.49,
+              "height": 15.967999999999998,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 65.623,
+              "y": 46.550999999999995,
+              "width": 5.971000000000004,
+              "height": 10.435000000000006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 65.623,
+              "y": 46.550999999999995,
+              "width": 5.971000000000004,
+              "height": 10.435000000000006,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 68.773,
+              "y": 47.265,
+              "width": 5.49400000000001,
+              "height": 7.225999999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 68.773,
+              "y": 47.265,
+              "width": 5.49400000000001,
+              "height": 7.225999999999999,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 74.246,
+              "y": 46.488,
+              "width": 4.096,
+              "height": 4.509999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_6",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 95.88600000000001,
+              "y": 47.42,
+              "width": 4.113999999999995,
+              "height": 5.363999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0036_6",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 95.88600000000001,
+              "y": 47.42,
+              "width": 4.113999999999995,
+              "height": 5.363999999999996,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0038",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cars_in_the_snow%2C_Torquay_-_geograph.org.uk_-_5698571.jpg/1280px-Cars_in_the_snow%2C_Torquay_-_geograph.org.uk_-_5698571.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0038_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 574,
+            "value": {
+              "x": 0.0,
+              "y": 42.809000000000005,
+              "width": 36.797000000000004,
+              "height": 54.78099999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0038_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 574,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 42.809000000000005,
+              "width": 36.797000000000004,
+              "height": 54.78099999999999,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0038_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 574,
+            "value": {
+              "x": 33.941,
+              "y": 44.01,
+              "width": 25.480000000000004,
+              "height": 17.446999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0038_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 574,
+            "value": {
+              "x": 76.40400000000001,
+              "y": 44.415,
+              "width": 10.578,
+              "height": 6.695000000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0038_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 574,
+            "value": {
+              "x": 74.88,
+              "y": 44.464999999999996,
+              "width": 3.3629999999999938,
+              "height": 5.811,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0038_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 574,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.88,
+              "y": 44.464999999999996,
+              "width": 3.3629999999999938,
+              "height": 5.811,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0038_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 574,
+            "value": {
+              "x": 65.798,
+              "y": 43.324,
+              "width": 2.674999999999994,
+              "height": 3.9090000000000016,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0049",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Rain_on_windshield_%2852353486136%29.jpg/1280px-Rain_on_windshield_%2852353486136%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0049_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 25.653,
+              "y": 61.00600000000001,
+              "width": 18.258000000000003,
+              "height": 19.399999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0049_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 682,
+            "image_rotation": 0,
+            "value": {
+              "x": 25.653,
+              "y": 61.00600000000001,
+              "width": 18.258000000000003,
+              "height": 19.399999999999995,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0050",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Parked_on_a_Highway..._%285655526697%29.jpg/1280px-Parked_on_a_Highway..._%285655526697%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0050_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 53.111,
+              "y": 64.748,
+              "width": 37.44500000000001,
+              "height": 33.760999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0050_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 53.111,
+              "y": 64.748,
+              "width": 37.44500000000001,
+              "height": 33.760999999999996,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0050_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 19.098000000000003,
+              "y": 64.461,
+              "width": 11.588000000000001,
+              "height": 16.166000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0050_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.098000000000003,
+              "y": 64.461,
+              "width": 11.588000000000001,
+              "height": 16.166000000000004,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0050_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 47.143,
+              "y": 62.063,
+              "width": 17.976000000000003,
+              "height": 22.699,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0050_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.143,
+              "y": 62.063,
+              "width": 17.976000000000003,
+              "height": 22.699,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0053",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1950-04-23_Mille_Miglia_Ferrari_166_0038M_Serafini_Salani.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0053_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 628,
+            "value": {
+              "x": 23.581,
+              "y": 50.196,
+              "width": 69.799,
+              "height": 43.111,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0060",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Cars_parked_at_night_on_Yafe_Nof_Street_-_panoramio.jpg/1280px-Cars_parked_at_night_on_Yafe_Nof_Street_-_panoramio.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0060_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 70.012,
+              "y": 44.376,
+              "width": 18.722000000000005,
+              "height": 24.656000000000006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0060_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.012,
+              "y": 44.376,
+              "width": 18.722000000000005,
+              "height": 24.656000000000006,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0060_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 43.857,
+              "y": 48.884,
+              "width": 18.210000000000004,
+              "height": 24.984,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0060_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 768,
+            "value": {
+              "x": 15.119,
+              "y": 43.175000000000004,
+              "width": 15.238000000000001,
+              "height": 21.74599999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0060_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 768,
+            "image_rotation": 0,
+            "value": {
+              "x": 15.119,
+              "y": 43.175000000000004,
+              "width": 15.238000000000001,
+              "height": 21.74599999999999,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0061",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/D%C3%BClmen%2C_Parkplatz%2C_BMW_Mini_--_2018_--_1567-71.jpg/1280px-D%C3%BClmen%2C_Parkplatz%2C_BMW_Mini_--_2018_--_1567-71.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0061_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 686,
+            "value": {
+              "x": 7.097,
+              "y": 22.529,
+              "width": 86.896,
+              "height": 64.429,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0061_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 686,
+            "value": {
+              "x": 3.003,
+              "y": 44.191,
+              "width": 6.8919999999999995,
+              "height": 3.389999999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0061_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 686,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.003,
+              "y": 44.191,
+              "width": 6.8919999999999995,
+              "height": 3.389999999999999,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0061_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 686,
+            "value": {
+              "x": 0.0,
+              "y": 43.823,
+              "width": 3.671,
+              "height": 4.154999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0061_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 686,
+            "image_rotation": 0,
+            "value": {
+              "x": 0.0,
+              "y": 43.823,
+              "width": 3.671,
+              "height": 4.154999999999998,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0070",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Cars_parked_along_the_lane_at_Eymore_Wood_-_geograph.org.uk_-_6570147.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0070_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 800,
+            "original_height": 655,
+            "value": {
+              "x": 87.157,
+              "y": 43.871,
+              "width": 9.684000000000005,
+              "height": 7.527,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 800,
+            "original_height": 655,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.157,
+              "y": 43.871,
+              "width": 9.684000000000005,
+              "height": 7.527,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 800,
+            "original_height": 655,
+            "value": {
+              "x": 66.805,
+              "y": 42.388,
+              "width": 19.247999999999998,
+              "height": 15.674000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 800,
+            "original_height": 655,
+            "value": {
+              "x": 52.331,
+              "y": 41.856,
+              "width": 9.134999999999993,
+              "height": 7.941999999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 800,
+            "original_height": 655,
+            "value": {
+              "x": 37.057,
+              "y": 41.689,
+              "width": 2.3870000000000005,
+              "height": 2.1320000000000006,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 800,
+            "original_height": 655,
+            "value": {
+              "x": 45.031,
+              "y": 41.744,
+              "width": 4.996,
+              "height": 4.587000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 800,
+            "original_height": 655,
+            "value": {
+              "x": 39.696999999999996,
+              "y": 40.494,
+              "width": 5.276000000000003,
+              "height": 4.4350000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0070_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 800,
+            "original_height": 655,
+            "image_rotation": 0,
+            "value": {
+              "x": 39.696999999999996,
+              "y": 40.494,
+              "width": 5.276000000000003,
+              "height": 4.4350000000000005,
+              "rotation": 0,
+              "choices": [
+                "occluded",
+                "group_of"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0071",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/World_Class_Traffic_Jam_2_%287454479488%29.jpg/1280px-World_Class_Traffic_Jam_2_%287454479488%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0071_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 744,
+            "value": {
+              "x": 65.432,
+              "y": 20.523,
+              "width": 9.377999999999997,
+              "height": 7.383999999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0071_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 744,
+            "image_rotation": 0,
+            "value": {
+              "x": 65.432,
+              "y": 20.523,
+              "width": 9.377999999999997,
+              "height": 7.383999999999999,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0071_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 744,
+            "value": {
+              "x": 79.717,
+              "y": 16.685,
+              "width": 13.745999999999992,
+              "height": 13.108999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0071_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 744,
+            "image_rotation": 0,
+            "value": {
+              "x": 79.717,
+              "y": 16.685,
+              "width": 13.745999999999992,
+              "height": 13.108999999999998,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0073",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Traffic_%284463379643%29.jpg/1280px-Traffic_%284463379643%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0073_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 37.838,
+              "y": 63.554,
+              "width": 27.409999999999997,
+              "height": 31.503999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0073_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 61.772000000000006,
+              "y": 33.385,
+              "width": 31.411,
+              "height": 29.705000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0073_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 46.543,
+              "y": 15.432000000000002,
+              "width": 29.708000000000002,
+              "height": 28.916999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0073_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 87.96000000000001,
+              "y": 8.58,
+              "width": 12.039999999999996,
+              "height": 22.148,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0073_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 682,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.96000000000001,
+              "y": 8.58,
+              "width": 12.039999999999996,
+              "height": 22.148,
+              "rotation": 0,
+              "choices": [
+                "truncated"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0080",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cars_driving_through_blowing_snow_on_NY_211_outside_Montgomery.jpg/1280px-Cars_driving_through_blowing_snow_on_NY_211_outside_Montgomery.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0080_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 621,
+            "value": {
+              "x": 74.95100000000001,
+              "y": 35.272999999999996,
+              "width": 18.194,
+              "height": 21.548000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0080_0",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 621,
+            "image_rotation": 0,
+            "value": {
+              "x": 74.95100000000001,
+              "y": 35.272999999999996,
+              "width": 18.194,
+              "height": 21.548000000000002,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0080_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 621,
+            "value": {
+              "x": 65.035,
+              "y": 35.486000000000004,
+              "width": 12.977000000000006,
+              "height": 13.440999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0080_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 1024,
+            "original_height": 621,
+            "image_rotation": 0,
+            "value": {
+              "x": 65.035,
+              "y": 35.486000000000004,
+              "width": 12.977000000000006,
+              "height": 13.440999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0080_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 621,
+            "value": {
+              "x": 30.858,
+              "y": 34.563,
+              "width": 2.651999999999999,
+              "height": 2.7969999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0085",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Snow-covered_cars%2C_Exeter_St_David%27s_-_geograph.org.uk_-_1149728.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0085_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 30.852,
+              "y": 41.708,
+              "width": 67.229,
+              "height": 50.215999999999994,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 73.447,
+              "y": 34.344,
+              "width": 13.992000000000004,
+              "height": 7.578999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_1",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 640,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.447,
+              "y": 34.344,
+              "width": 13.992000000000004,
+              "height": 7.578999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_2",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 43.545,
+              "y": 37.069,
+              "width": 21.926000000000002,
+              "height": 13.858999999999993,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_2",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 640,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 43.545,
+              "y": 37.069,
+              "width": 21.926000000000002,
+              "height": 13.858999999999993,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_3",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 29.284,
+              "y": 36.264,
+              "width": 17.763,
+              "height": 10.441999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_3",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 640,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 29.284,
+              "y": 36.264,
+              "width": 17.763,
+              "height": 10.441999999999997,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_4",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 25.337,
+              "y": 34.129,
+              "width": 18.510000000000005,
+              "height": 10.204000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_4",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 640,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 25.337,
+              "y": 34.129,
+              "width": 18.510000000000005,
+              "height": 10.204000000000002,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_5",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 640,
+            "original_height": 480,
+            "value": {
+              "x": 20.079,
+              "y": 33.934,
+              "width": 12.732000000000001,
+              "height": 10.03,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0085_5",
+            "from_name": "attrs",
+            "to_name": "image",
+            "type": "choices",
+            "original_width": 640,
+            "original_height": 480,
+            "image_rotation": 0,
+            "value": {
+              "x": 20.079,
+              "y": 33.934,
+              "width": 12.732000000000001,
+              "height": 10.03,
+              "rotation": 0,
+              "choices": [
+                "occluded"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0095",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sk%C3%A1ro%C5%A1_-_Local_shopping_centre_on_Poto%C4%8Dn%C3%A1_street%2C_seen_from_the_road_bridge_over_the_local_stream%2C_in_front_of_the_municipal_office_%28May_2026%29.jpg/1280px-Sk%C3%A1ro%C5%A1_-_Local_shopping_centre_on_Poto%C4%8Dn%C3%A1_street%2C_seen_from_the_road_bridge_over_the_local_stream%2C_in_front_of_the_municipal_office_%28May_2026%29.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0095_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 767,
+            "value": {
+              "x": 65.591,
+              "y": 40.550000000000004,
+              "width": 12.478,
+              "height": 8.988999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          },
+          {
+            "id": "img_new_0095_1",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 767,
+            "value": {
+              "x": 78.413,
+              "y": 40.536,
+              "width": 14.947,
+              "height": 9.153,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "img_new_0096",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/DSCF0726_Stacked_oxygen_cylinders_stand_along_a_covered_parking_ramp_leading_to_parked_cars_and_a_bright_exit_in_the_distance.jpg/1280px-DSCF0726_Stacked_oxygen_cylinders_stand_along_a_covered_parking_ramp_leading_to_parked_cars_and_a_bright_exit_in_the_distance.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "id": "img_new_0096_0",
+            "from_name": "box",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "image_rotation": 0,
+            "original_width": 1024,
+            "original_height": 682,
+            "value": {
+              "x": 66.69800000000001,
+              "y": 40.995,
+              "width": 20.716999999999995,
+              "height": 18.483,
+              "rotation": 0,
+              "rectanglelabels": [
+                "Car"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false
+      }
+    ]
+  }
+]

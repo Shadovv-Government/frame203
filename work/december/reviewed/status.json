@@ -1,0 +1,14 @@
+{
+  "sms_main": {
+    "reviewed": 90,
+    "expected": 90
+  },
+  "cars_repeat": {
+    "reviewed": 10,
+    "expected": 10
+  },
+  "cars_main_remaining": {
+    "reviewed": 14,
+    "expected": 14
+  }
+}
