@@ -1,0 +1,3789 @@
+{
+  "sms_new_0004": {
+    "id": "sms_new_0004",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:22:05.117921+00:00",
+    "label": "spam",
+    "subtype": "prize"
+  },
+  "sms_new_0011": {
+    "id": "sms_new_0011",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:22:43.575558+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0028": {
+    "id": "sms_new_0028",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:22:51.352028+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0040": {
+    "id": "sms_new_0040",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:22:55.562332+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0055": {
+    "id": "sms_new_0055",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:05.033058+00:00",
+    "label": "spam",
+    "subtype": "premium"
+  },
+  "sms_new_0070": {
+    "id": "sms_new_0070",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:14.606852+00:00",
+    "label": "spam",
+    "subtype": "premium"
+  },
+  "sms_new_0073": {
+    "id": "sms_new_0073",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:20.312454+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0084": {
+    "id": "sms_new_0084",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:22.331063+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0087": {
+    "id": "sms_new_0087",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:23.086425+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0091": {
+    "id": "sms_new_0091",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:23.326073+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0094": {
+    "id": "sms_new_0094",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:23.535560+00:00",
+    "label": "spam",
+    "subtype": "fraud"
+  },
+  "sms_new_0108": {
+    "id": "sms_new_0108",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:25.806217+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0112": {
+    "id": "sms_new_0112",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:34.395940+00:00",
+    "label": "spam",
+    "subtype": "fraud"
+  },
+  "sms_new_0128": {
+    "id": "sms_new_0128",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:34.961618+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0001": {
+    "id": "sms_new_0001",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:35.929954+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0003": {
+    "id": "sms_new_0003",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:36.554046+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0005": {
+    "id": "sms_new_0005",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:36.949037+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0007": {
+    "id": "sms_new_0007",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:37.692087+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0008": {
+    "id": "sms_new_0008",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:37.964305+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0009": {
+    "id": "sms_new_0009",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:38.215630+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0010": {
+    "id": "sms_new_0010",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:38.752353+00:00",
+    "label": "spam",
+    "subtype": "prize"
+  },
+  "sms_new_0016": {
+    "id": "sms_new_0016",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:38.970800+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0017": {
+    "id": "sms_new_0017",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:39.192257+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0018": {
+    "id": "sms_new_0018",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:39.500224+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0019": {
+    "id": "sms_new_0019",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:39.802237+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0020": {
+    "id": "sms_new_0020",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:40.000411+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0024": {
+    "id": "sms_new_0024",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:40.152753+00:00",
+    "label": "spam",
+    "subtype": "fraud"
+  },
+  "sms_new_0026": {
+    "id": "sms_new_0026",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:40.518548+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0027": {
+    "id": "sms_new_0027",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:40.694293+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0029": {
+    "id": "sms_new_0029",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:40.870608+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0030": {
+    "id": "sms_new_0030",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:41.033862+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0032": {
+    "id": "sms_new_0032",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:41.220649+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0033": {
+    "id": "sms_new_0033",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:41.398358+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0038": {
+    "id": "sms_new_0038",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:41.560472+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0039": {
+    "id": "sms_new_0039",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:41.728749+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0041": {
+    "id": "sms_new_0041",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:41.903770+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0042": {
+    "id": "sms_new_0042",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:42.077191+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0043": {
+    "id": "sms_new_0043",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:42.252590+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0044": {
+    "id": "sms_new_0044",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:42.430937+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0046": {
+    "id": "sms_new_0046",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:42.623310+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0047": {
+    "id": "sms_new_0047",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:42.787206+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0051": {
+    "id": "sms_new_0051",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:42.959303+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0052": {
+    "id": "sms_new_0052",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:43.142638+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0053": {
+    "id": "sms_new_0053",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:43.324232+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0054": {
+    "id": "sms_new_0054",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:43.503677+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0056": {
+    "id": "sms_new_0056",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:43.693738+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0060": {
+    "id": "sms_new_0060",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:43.881282+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0061": {
+    "id": "sms_new_0061",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:44.065267+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0062": {
+    "id": "sms_new_0062",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:44.245544+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0063": {
+    "id": "sms_new_0063",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:44.448808+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0066": {
+    "id": "sms_new_0066",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:44.650588+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0077": {
+    "id": "sms_new_0077",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:44.832993+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0078": {
+    "id": "sms_new_0078",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:45.042880+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0079": {
+    "id": "sms_new_0079",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:45.231848+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0080": {
+    "id": "sms_new_0080",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:45.420460+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0082": {
+    "id": "sms_new_0082",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:45.606656+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0083": {
+    "id": "sms_new_0083",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:45.783435+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0090": {
+    "id": "sms_new_0090",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:45.950650+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0092": {
+    "id": "sms_new_0092",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:46.141434+00:00",
+    "label": "spam",
+    "subtype": "fraud"
+  },
+  "sms_new_0095": {
+    "id": "sms_new_0095",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:46.325390+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0096": {
+    "id": "sms_new_0096",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:46.507518+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0097": {
+    "id": "sms_new_0097",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:46.672369+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0099": {
+    "id": "sms_new_0099",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:46.866830+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0101": {
+    "id": "sms_new_0101",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:47.037319+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0110": {
+    "id": "sms_new_0110",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:47.203909+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0111": {
+    "id": "sms_new_0111",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:47.380524+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0114": {
+    "id": "sms_new_0114",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:47.562004+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0115": {
+    "id": "sms_new_0115",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:47.734300+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0116": {
+    "id": "sms_new_0116",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:47.926899+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0118": {
+    "id": "sms_new_0118",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:48.095012+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0120": {
+    "id": "sms_new_0120",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:48.287162+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0121": {
+    "id": "sms_new_0121",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:48.475515+00:00",
+    "label": "spam",
+    "subtype": "premium"
+  },
+  "sms_new_0122": {
+    "id": "sms_new_0122",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:48.639424+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0125": {
+    "id": "sms_new_0125",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:49.992445+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0126": {
+    "id": "sms_new_0126",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:50.471665+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0127": {
+    "id": "sms_new_0127",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:50.675374+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0130": {
+    "id": "sms_new_0130",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:50.852382+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0131": {
+    "id": "sms_new_0131",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:51.031599+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0132": {
+    "id": "sms_new_0132",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:51.220930+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0134": {
+    "id": "sms_new_0134",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:51.403851+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0136": {
+    "id": "sms_new_0136",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:51.587072+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0137": {
+    "id": "sms_new_0137",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:51.776639+00:00",
+    "label": "spam",
+    "subtype": "prize"
+  },
+  "sms_new_0139": {
+    "id": "sms_new_0139",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:52.139778+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0141": {
+    "id": "sms_new_0141",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:52.316129+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0143": {
+    "id": "sms_new_0143",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:52.506684+00:00",
+    "label": "spam",
+    "subtype": "smishing"
+  },
+  "sms_new_0145": {
+    "id": "sms_new_0145",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:52.657575+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0146": {
+    "id": "sms_new_0146",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:52.845941+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0147": {
+    "id": "sms_new_0147",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:52.979058+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "sms_new_0148": {
+    "id": "sms_new_0148",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:53.177421+00:00",
+    "label": "ham",
+    "subtype": ""
+  },
+  "sms_new_0150": {
+    "id": "sms_new_0150",
+    "stage": "sms_main",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T12:23:53.366956+00:00",
+    "label": "spam",
+    "subtype": "promo"
+  },
+  "img_new_0005": {
+    "id": "img_new_0005",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:38:52.849149+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.11484695971012115,
+        "y": 0.6483499209086099,
+        "w": 0.21077857911586761,
+        "h": 0.10886263847351074,
+        "attrs": []
+      },
+      {
+        "x": 0.790939599275589,
+        "y": 0.6390073895454407,
+        "w": 0.11061695218086243,
+        "h": 0.0822466413180033,
+        "attrs": []
+      },
+      {
+        "x": 0.3095214366912842,
+        "y": 0.6417241493860879,
+        "w": 0.14330750703811646,
+        "h": 0.07978292306264245,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7119613885879517,
+        "y": 0.6402819156646729,
+        "w": 0.08764088153839111,
+        "h": 0.07233246167500818,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0,
+        "y": 0.6255423625310262,
+        "w": 0.08051763474941254,
+        "h": 0.0643200476964314,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.6441890299320221,
+        "y": 0.6392644842465719,
+        "w": 0.07763493061065674,
+        "h": 0.06468131144841505,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6037834882736206,
+        "y": 0.6437477270762124,
+        "w": 0.05437090992927551,
+        "h": 0.05353569984436035,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.08326568454504013,
+        "y": 0.639758030573527,
+        "w": 0.08867456763982773,
+        "h": 0.09342336654663086,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.47615058720111847,
+        "y": 0.6396130124727885,
+        "w": 0.04113420844078064,
+        "h": 0.04357479015986132,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.554695188999176,
+        "y": 0.6408484379450479,
+        "w": 0.05801045894622803,
+        "h": 0.052173177401224846,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.044776685535907745,
+        "y": 0.6322347521781921,
+        "w": 0.11758694797754288,
+        "h": 0.07173277934392297,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5084826350212097,
+        "y": 0.6370657285054525,
+        "w": 0.044741153717041016,
+        "h": 0.05343715349833166,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.18855884671211243,
+        "y": 0.6292123397191366,
+        "w": 0.12027138471603394,
+        "h": 0.04134599367777502,
+        "attrs": [
+          "group_of",
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.04626064375042915,
+        "y": 0.6425394614537558,
+        "w": 0.05398225411772728,
+        "h": 0.07425137360890699,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.27392271161079407,
+        "y": 0.6390349070231119,
+        "w": 0.08358192443847656,
+        "h": 0.04716781775156664,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0011": {
+    "id": "img_new_0011",
+    "stage": "cars_repeat",
+    "note": "рамка не захватывает весь автомобиль",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:41:07.248737+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.44793038070201874,
+        "y": 0.6629800209202026,
+        "w": 0.07778388261795044,
+        "h": 0.11122905473904865,
+        "attrs": []
+      },
+      {
+        "x": 0.1978876292705536,
+        "y": 0.7512246856241981,
+        "w": 0.13777276873588562,
+        "h": 0.1875856013591688,
+        "attrs": []
+      },
+      {
+        "x": 0.5890421867370605,
+        "y": 0.6410279707475142,
+        "w": 0.08395266532897949,
+        "h": 0.10844642885269662,
+        "attrs": []
+      },
+      {
+        "x": 0.5580762028694153,
+        "y": 0.5216741477988682,
+        "w": 0.050948381423950195,
+        "h": 0.06752036533747252,
+        "attrs": []
+      },
+      {
+        "x": 0.8229129910469055,
+        "y": 0.4257243539580851,
+        "w": 0.0471462607383728,
+        "h": 0.04107341598555491,
+        "attrs": []
+      },
+      {
+        "x": 0.42315807938575745,
+        "y": 0.4263851579682918,
+        "w": 0.03167057782411575,
+        "h": 0.04143002865251555,
+        "attrs": []
+      },
+      {
+        "x": 0.34136143885552883,
+        "y": 0.5510581455622251,
+        "w": 0.07094057090580463,
+        "h": 0.09549771306102228,
+        "attrs": []
+      },
+      {
+        "x": 0.6670747101306915,
+        "y": 0.3665437222925449,
+        "w": 0.03058040142059326,
+        "h": 0.03125787550403225,
+        "attrs": []
+      },
+      {
+        "x": 0.5327687412500381,
+        "y": 0.46035978031997454,
+        "w": 0.03959064185619354,
+        "h": 0.05004699349053793,
+        "attrs": []
+      },
+      {
+        "x": 0.47778213024139404,
+        "y": 0.3830497831193583,
+        "w": 0.022413909435272217,
+        "h": 0.028466434422825763,
+        "attrs": []
+      },
+      {
+        "x": 0.4549995958805084,
+        "y": 0.5162186161164315,
+        "w": 0.047534555196762085,
+        "h": 0.048643856104517935,
+        "attrs": []
+      },
+      {
+        "x": 0.3304412364959717,
+        "y": 0.41918426245188783,
+        "w": 0.035135895013809204,
+        "h": 0.03785253619868034,
+        "attrs": []
+      },
+      {
+        "x": 0.44827935099601746,
+        "y": 0.3642900472512343,
+        "w": 0.019171714782714844,
+        "h": 0.022451546185177418,
+        "attrs": []
+      },
+      {
+        "x": 0.7403808236122131,
+        "y": 0.38545307595708855,
+        "w": 0.028178513050079346,
+        "h": 0.0322946677110062,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5250970125198364,
+        "y": 0.4045437452031021,
+        "w": 0.03253275156021118,
+        "h": 0.04634649103338068,
+        "attrs": []
+      },
+      {
+        "x": 0.4899161159992218,
+        "y": 0.3643639444256109,
+        "w": 0.020339056849479675,
+        "h": 0.025346199438369132,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.8611472845077515,
+        "y": 0.3714858304020946,
+        "w": 0.031786441802978516,
+        "h": 0.030548923525992033,
+        "attrs": []
+      },
+      {
+        "x": 0.22950471937656403,
+        "y": 0.5151187751300174,
+        "w": 0.04473431408405304,
+        "h": 0.03862464882411576,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0016": {
+    "id": "img_new_0016",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:42:19.666563+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.26490268111228943,
+        "y": 0.5416293326011501,
+        "w": 0.16041219234466553,
+        "h": 0.1288610777197695,
+        "attrs": []
+      },
+      {
+        "x": 0.45643970370292664,
+        "y": 0.5476495737204454,
+        "w": 0.06624490022659302,
+        "h": 0.054446983896742074,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.00033313711173832417,
+        "y": 0.5091010846000962,
+        "w": 0.11972067574970424,
+        "h": 0.3188127981952209,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.5340220928192139,
+        "y": 0.5399018676399835,
+        "w": 0.03624880313873291,
+        "h": 0.03572418123396259,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.40519005060195923,
+        "y": 0.5547231858776461,
+        "w": 0.04046526551246643,
+        "h": 0.07111206502159328,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5640541464090347,
+        "y": 0.5444982981751741,
+        "w": 0.014678657054901123,
+        "h": 0.024995574503700047,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6769014596939087,
+        "y": 0.5441446164486345,
+        "w": 0.07632258534431458,
+        "h": 0.0730732221407624,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0025": {
+    "id": "img_new_0025",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:43:54.101461+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.20534153282642365,
+        "y": 0.3038822073391106,
+        "w": 0.5402570813894272,
+        "h": 0.5944617710505062,
+        "attrs": []
+      },
+      {
+        "x": 0.8568885922431946,
+        "y": 0.3354395086115057,
+        "w": 0.14282947778701782,
+        "h": 0.47879426570232314,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.00021495818509720266,
+        "y": 0.4138246687276622,
+        "w": 0.0764383956848178,
+        "h": 0.5833000563456515,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.6952220797538757,
+        "y": 0.2863858130670363,
+        "w": 0.2652547359466553,
+        "h": 0.35534345789039584,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.1923425942659378,
+        "y": 0.24285188378476674,
+        "w": 0.11918650567531586,
+        "h": 0.17878506120698542,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6203057169914246,
+        "y": 0.2713652132543301,
+        "w": 0.15956464409828186,
+        "h": 0.2324902934412802,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5445388555526733,
+        "y": 0.25374343737828764,
+        "w": 0.102833092212677,
+        "h": 0.12682042723177467,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.594872236251831,
+        "y": 0.29185058504255634,
+        "w": 0.05248236656188965,
+        "h": 0.13854051964723474,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.36974528431892395,
+        "y": 0.23837461499524606,
+        "w": 0.11987432837486267,
+        "h": 0.0950043530058651,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6814794540405273,
+        "y": 0.22393414002359788,
+        "w": 0.10898011922836304,
+        "h": 0.05204918377560255,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5133695602416992,
+        "y": 0.23935764346304528,
+        "w": 0.037628769874572754,
+        "h": 0.0932501739770436,
+        "attrs": [
+          "group_of",
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0029": {
+    "id": "img_new_0029",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:46:30.623885+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.3786512017250061,
+        "y": 0.5162885189056396,
+        "w": 0.057321399450302124,
+        "h": 0.034863948822021484,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.00014978712715674192,
+        "y": 0.5239430467287699,
+        "w": 0.030613248512963764,
+        "h": 0.028580347696940178,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.140602245926857,
+        "y": 0.511502186457316,
+        "w": 0.02630777657032013,
+        "h": 0.030175844828287834,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.04202117398381233,
+        "y": 0.5106603503227234,
+        "w": 0.029881034046411514,
+        "h": 0.028396785259246826,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.24788127839565277,
+        "y": 0.5156702597935995,
+        "w": 0.02904011309146881,
+        "h": 0.03128182888031006,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.10998156666755676,
+        "y": 0.5187544624010721,
+        "w": 0.019247040152549744,
+        "h": 0.023079395294189453,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0031": {
+    "id": "img_new_0031",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:47:21.818274+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.019623177126049995,
+        "y": 0.48049872370049507,
+        "w": 0.13607103936374187,
+        "h": 0.10335179697168939,
+        "attrs": []
+      },
+      {
+        "x": 0.6196612119674683,
+        "y": 0.4858924488029858,
+        "w": 0.13039982318878174,
+        "h": 0.09199372848661824,
+        "attrs": []
+      },
+      {
+        "x": 0.20170383155345917,
+        "y": 0.48061015818378716,
+        "w": 0.10798390209674835,
+        "h": 0.09421743260751864,
+        "attrs": []
+      },
+      {
+        "x": 0.1587313413619995,
+        "y": 0.4897800558864481,
+        "w": 0.05825348198413849,
+        "h": 0.04772660661451889,
+        "attrs": [
+          "group_of",
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.29872891306877136,
+        "y": 0.48826680702738234,
+        "w": 0.08330756425857544,
+        "h": 0.07766463780167082,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7585516273975372,
+        "y": 0.49741458703975866,
+        "w": 0.20895645022392273,
+        "h": 0.07391145913907798,
+        "attrs": []
+      },
+      {
+        "x": 0.7548304796218872,
+        "y": 0.5060222663501702,
+        "w": 0.06373965740203857,
+        "h": 0.042376255753016616,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.49790316820144653,
+        "y": 0.488536540116414,
+        "w": 0.11599886417388916,
+        "h": 0.08127281264503405,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0037": {
+    "id": "img_new_0037",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:47:33.535876+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.287109375,
+        "y": 0.3190104166666667,
+        "w": 0.0244140625,
+        "h": 0.06380208333333331,
+        "attrs": []
+      },
+      {
+        "x": 0.4541015625,
+        "y": 0.328125,
+        "w": 0.0205078125,
+        "h": 0.048177083333333315,
+        "attrs": []
+      },
+      {
+        "x": 0.478515625,
+        "y": 0.32291666666666674,
+        "w": 0.021484375,
+        "h": 0.05078125,
+        "attrs": []
+      },
+      {
+        "x": 0.517578125,
+        "y": 0.31640625,
+        "w": 0.0205078125,
+        "h": 0.0625,
+        "attrs": []
+      },
+      {
+        "x": 0.546875,
+        "y": 0.328125,
+        "w": 0.021484375,
+        "h": 0.053385416666666685,
+        "attrs": []
+      },
+      {
+        "x": 0.5869140625,
+        "y": 0.3177083333333333,
+        "w": 0.021484375,
+        "h": 0.06380208333333337,
+        "attrs": []
+      },
+      {
+        "x": 0.6142578125,
+        "y": 0.3177083333333333,
+        "w": 0.01953125,
+        "h": 0.061197916666666685,
+        "attrs": []
+      },
+      {
+        "x": 0.6396484375,
+        "y": 0.3177083333333333,
+        "w": 0.0263671875,
+        "h": 0.05989583333333338,
+        "attrs": []
+      },
+      {
+        "x": 0.681640625,
+        "y": 0.32421875,
+        "w": 0.021484375,
+        "h": 0.05078125,
+        "attrs": []
+      },
+      {
+        "x": 0.66015625,
+        "y": 0.40364583333333326,
+        "w": 0.0224609375,
+        "h": 0.061197916666666685,
+        "attrs": []
+      },
+      {
+        "x": 0.6376953125,
+        "y": 0.41015625,
+        "w": 0.01953125,
+        "h": 0.061197916666666685,
+        "attrs": []
+      },
+      {
+        "x": 0.255859375,
+        "y": 0.55078125,
+        "w": 0.0234375,
+        "h": 0.05989583333333338,
+        "attrs": []
+      },
+      {
+        "x": 0.2841796875,
+        "y": 0.55078125,
+        "w": 0.0185546875,
+        "h": 0.04817708333333338,
+        "attrs": []
+      },
+      {
+        "x": 0.3115234375,
+        "y": 0.5533854166666666,
+        "w": 0.0205078125,
+        "h": 0.05598958333333338,
+        "attrs": []
+      },
+      {
+        "x": 0.6689453125,
+        "y": 0.5494791666666666,
+        "w": 0.0185546875,
+        "h": 0.06119791666666674,
+        "attrs": []
+      },
+      {
+        "x": 0.6923828125,
+        "y": 0.54296875,
+        "w": 0.0234375,
+        "h": 0.06770833333333337,
+        "attrs": []
+      },
+      {
+        "x": 0.7255859375,
+        "y": 0.5481770833333334,
+        "w": 0.0205078125,
+        "h": 0.06380208333333326,
+        "attrs": []
+      },
+      {
+        "x": 0.7529296875,
+        "y": 0.5442708333333334,
+        "w": 0.0244140625,
+        "h": 0.06640625,
+        "attrs": []
+      },
+      {
+        "x": 0.2783203125,
+        "y": 0.6393229166666666,
+        "w": 0.0244140625,
+        "h": 0.0625,
+        "attrs": []
+      },
+      {
+        "x": 0.30859375,
+        "y": 0.6497395833333335,
+        "w": 0.0244140625,
+        "h": 0.06770833333333326,
+        "attrs": []
+      },
+      {
+        "x": 0.3388671875,
+        "y": 0.6458333333333335,
+        "w": 0.025390625,
+        "h": 0.05989583333333326,
+        "attrs": []
+      },
+      {
+        "x": 0.37109375,
+        "y": 0.6432291666666665,
+        "w": 0.0234375,
+        "h": 0.06380208333333337,
+        "attrs": []
+      },
+      {
+        "x": 0.3994140625,
+        "y": 0.63671875,
+        "w": 0.0224609375,
+        "h": 0.06119791666666662,
+        "attrs": []
+      },
+      {
+        "x": 0.6064453125,
+        "y": 0.6380208333333334,
+        "w": 0.021484375,
+        "h": 0.05859375,
+        "attrs": []
+      },
+      {
+        "x": 0.7119140625,
+        "y": 0.6536458333333335,
+        "w": 0.025390625,
+        "h": 0.05729166666666662,
+        "attrs": []
+      },
+      {
+        "x": 0.7470703125,
+        "y": 0.6575520833333335,
+        "w": 0.021484375,
+        "h": 0.05078125,
+        "attrs": []
+      },
+      {
+        "x": 0.775390625,
+        "y": 0.6484375,
+        "w": 0.0185546875,
+        "h": 0.0546875,
+        "attrs": []
+      },
+      {
+        "x": 0.2392578125,
+        "y": 0.78515625,
+        "w": 0.0224609375,
+        "h": 0.06770833333333337,
+        "attrs": []
+      },
+      {
+        "x": 0.263671875,
+        "y": 0.79296875,
+        "w": 0.0205078125,
+        "h": 0.05598958333333338,
+        "attrs": []
+      },
+      {
+        "x": 0.291015625,
+        "y": 0.78515625,
+        "w": 0.0234375,
+        "h": 0.06901041666666663,
+        "attrs": []
+      },
+      {
+        "x": 0.31640625,
+        "y": 0.7955729166666665,
+        "w": 0.0185546875,
+        "h": 0.04947916666666674,
+        "attrs": []
+      },
+      {
+        "x": 0.3427734375,
+        "y": 0.7955729166666665,
+        "w": 0.0244140625,
+        "h": 0.0546875,
+        "attrs": []
+      },
+      {
+        "x": 0.37109375,
+        "y": 0.78125,
+        "w": 0.0244140625,
+        "h": 0.07421875,
+        "attrs": []
+      },
+      {
+        "x": 0.4052734375,
+        "y": 0.78515625,
+        "w": 0.021484375,
+        "h": 0.05338541666666662,
+        "attrs": []
+      },
+      {
+        "x": 0.5078125,
+        "y": 0.78125,
+        "w": 0.02734375,
+        "h": 0.06901041666666663,
+        "attrs": []
+      },
+      {
+        "x": 0.65625,
+        "y": 0.8020833333333335,
+        "w": 0.0234375,
+        "h": 0.05338541666666662,
+        "attrs": []
+      },
+      {
+        "x": 0.689453125,
+        "y": 0.7916666666666665,
+        "w": 0.0244140625,
+        "h": 0.06640625,
+        "attrs": []
+      },
+      {
+        "x": 0.724609375,
+        "y": 0.7864583333333335,
+        "w": 0.0244140625,
+        "h": 0.06770833333333326,
+        "attrs": []
+      },
+      {
+        "x": 0.7587890625,
+        "y": 0.7955729166666665,
+        "w": 0.0244140625,
+        "h": 0.06119791666666674,
+        "attrs": []
+      },
+      {
+        "x": 0.783203125,
+        "y": 0.7903645833333335,
+        "w": 0.02734375,
+        "h": 0.0703125,
+        "attrs": []
+      },
+      {
+        "x": 0.8203125,
+        "y": 0.7877604166666665,
+        "w": 0.029296875,
+        "h": 0.0625,
+        "attrs": []
+      },
+      {
+        "x": 0.8525390625,
+        "y": 0.7916666666666665,
+        "w": 0.0224609375,
+        "h": 0.05989583333333338,
+        "attrs": []
+      },
+      {
+        "x": 0.9267578125,
+        "y": 0.78515625,
+        "w": 0.0302734375,
+        "h": 0.05989583333333338,
+        "attrs": []
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0042": {
+    "id": "img_new_0042",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:47:45.791010+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.6220009326934814,
+        "y": 0.6638943990071614,
+        "w": 0.03301148414611821,
+        "h": 0.04415493011474614,
+        "attrs": []
+      },
+      {
+        "x": 0.5815980672836304,
+        "y": 0.7500564575195312,
+        "w": 0.03493523597717285,
+        "h": 0.05720329284667969,
+        "attrs": []
+      },
+      {
+        "x": 0.4061862826347351,
+        "y": 0.6311132431030273,
+        "w": 0.030963146686553977,
+        "h": 0.030292320251464888,
+        "attrs": []
+      },
+      {
+        "x": 0.5747735977172852,
+        "y": 0.6759544372558594,
+        "w": 0.02882971763610831,
+        "h": 0.03328177134195964,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5988759279251099,
+        "y": 0.6690868377685547,
+        "w": 0.027572560310363703,
+        "h": 0.03918743133544922,
+        "attrs": []
+      },
+      {
+        "x": 0.4235089302062988,
+        "y": 0.6201549530029297,
+        "w": 0.029688930511474646,
+        "h": 0.029246838887532545,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.39998462200164797,
+        "y": 0.6986942927042644,
+        "w": 0.02753894329071044,
+        "h": 0.034520848592122455,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.547733736038208,
+        "y": 0.7371255874633789,
+        "w": 0.040323710441589444,
+        "h": 0.07277418772379562,
+        "attrs": []
+      },
+      {
+        "x": 0.6476444005966187,
+        "y": 0.6646987279256185,
+        "w": 0.02954807281494143,
+        "h": 0.03953107198079431,
+        "attrs": []
+      },
+      {
+        "x": 0.36734967231750487,
+        "y": 0.649062220255534,
+        "w": 0.02726280689239502,
+        "h": 0.02611309687296548,
+        "attrs": []
+      },
+      {
+        "x": 0.5184510231018067,
+        "y": 0.7611801147460937,
+        "w": 0.03660993576049798,
+        "h": 0.0557469685872396,
+        "attrs": []
+      },
+      {
+        "x": 0.6062863826751709,
+        "y": 0.7474024454752605,
+        "w": 0.04011201858520508,
+        "h": 0.05478954315185547,
+        "attrs": []
+      },
+      {
+        "x": 0.45445556640625,
+        "y": 0.6910514831542969,
+        "w": 0.028181600570678703,
+        "h": 0.04046579996744793,
+        "attrs": []
+      },
+      {
+        "x": 0.3435841381549835,
+        "y": 0.6497231801350911,
+        "w": 0.02624801993370057,
+        "h": 0.026783879597981786,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.4452275276184082,
+        "y": 0.6180614789326986,
+        "w": 0.0244543075561523,
+        "h": 0.024888769785563092,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5375414848327636,
+        "y": 0.6439220428466796,
+        "w": 0.02619423866271975,
+        "h": 0.029827245076497477,
+        "attrs": []
+      },
+      {
+        "x": 0.504397737979889,
+        "y": 0.6897238095601401,
+        "w": 0.02787715196609497,
+        "h": 0.0354836463928222,
+        "attrs": []
+      },
+      {
+        "x": 0.49746763706207275,
+        "y": 0.6016756693522135,
+        "w": 0.025367355346679665,
+        "h": 0.023508453369140647,
+        "attrs": []
+      },
+      {
+        "x": 0.38989949226379395,
+        "y": 0.6414567947387695,
+        "w": 0.026582288742065422,
+        "h": 0.022995185852050848,
+        "attrs": []
+      },
+      {
+        "x": 0.6658560276031494,
+        "y": 0.7415783564249675,
+        "w": 0.036928081512451194,
+        "h": 0.04997965494791656,
+        "attrs": []
+      },
+      {
+        "x": 0.5528502702713013,
+        "y": 0.5883867899576823,
+        "w": 0.023698735237121515,
+        "h": 0.02232602437337239,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.4930880546569824,
+        "y": 0.652884070078532,
+        "w": 0.02740497589111329,
+        "h": 0.040832583109537746,
+        "attrs": []
+      },
+      {
+        "x": 0.5731346607208252,
+        "y": 0.5847303390502929,
+        "w": 0.02714095115661619,
+        "h": 0.02498251597086598,
+        "attrs": []
+      },
+      {
+        "x": 0.48492109775543213,
+        "y": 0.7635642687479653,
+        "w": 0.037459731101989746,
+        "h": 0.06068700154622397,
+        "attrs": []
+      },
+      {
+        "x": 0.5153326511383056,
+        "y": 0.6477697054545085,
+        "w": 0.027651977539062567,
+        "h": 0.03959013621012364,
+        "attrs": []
+      },
+      {
+        "x": 0.11405647993087768,
+        "y": 0.7788148244222005,
+        "w": 0.03361028432846071,
+        "h": 0.04104210535685226,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5347408771514892,
+        "y": 0.6862950642903646,
+        "w": 0.023347544670105025,
+        "h": 0.03344561258951828,
+        "attrs": []
+      },
+      {
+        "x": 0.45587308406829835,
+        "y": 0.7694565773010253,
+        "w": 0.03220851421356202,
+        "h": 0.05858697891235353,
+        "attrs": []
+      },
+      {
+        "x": 0.627280592918396,
+        "y": 0.6371649742126465,
+        "w": 0.02959508895874019,
+        "h": 0.033171653747558594,
+        "attrs": []
+      },
+      {
+        "x": 0.5577667236328125,
+        "y": 0.6834410985310871,
+        "w": 0.026623773574829035,
+        "h": 0.03654766082763672,
+        "attrs": []
+      },
+      {
+        "x": 0.6037607192993164,
+        "y": 0.5749403635660807,
+        "w": 0.02456099987030025,
+        "h": 0.02239093780517587,
+        "attrs": []
+      },
+      {
+        "x": 0.5587716102600098,
+        "y": 0.6416157722473145,
+        "w": 0.029807996749877885,
+        "h": 0.040360736846923755,
+        "attrs": []
+      },
+      {
+        "x": 0.4809152603149414,
+        "y": 0.6975614229838052,
+        "w": 0.025574398040771492,
+        "h": 0.03113546371459963,
+        "attrs": []
+      },
+      {
+        "x": 0.6024748802185058,
+        "y": 0.6432714144388835,
+        "w": 0.025012612342834473,
+        "h": 0.02800353368123376,
+        "attrs": []
+      },
+      {
+        "x": 0.3247622728347778,
+        "y": 0.6596832275390625,
+        "w": 0.027226591110229514,
+        "h": 0.03101825714111328,
+        "attrs": []
+      },
+      {
+        "x": 0.5489511966705323,
+        "y": 0.6718698819478353,
+        "w": 0.03293635845184317,
+        "h": 0.046902561187744156,
+        "attrs": []
+      },
+      {
+        "x": 0.36550991535186766,
+        "y": 0.6816258112589518,
+        "w": 0.02167003154754638,
+        "h": 0.0220891952514648,
+        "attrs": []
+      },
+      {
+        "x": 0.5341262102127076,
+        "y": 0.5927361170450847,
+        "w": 0.026177597045898393,
+        "h": 0.02181797027587884,
+        "attrs": []
+      },
+      {
+        "x": 0.5847488880157471,
+        "y": 0.6450239817301431,
+        "w": 0.02491073608398431,
+        "h": 0.02185866038004558,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.31621618270874025,
+        "y": 0.7963403383890788,
+        "w": 0.03395023345947262,
+        "h": 0.06296720504760744,
+        "attrs": []
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0068": {
+    "id": "img_new_0068",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:49:11.779990+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.40651509165763855,
+        "y": 0.566831818074425,
+        "w": 0.170024111866951,
+        "h": 0.19665023937952486,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.2652241587638855,
+        "y": 0.5356322928957226,
+        "w": 0.1158430278301239,
+        "h": 0.14904653152063096,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7503519058227539,
+        "y": 0.5273028063284687,
+        "w": 0.12461555004119873,
+        "h": 0.08204556909824046,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6384709775447845,
+        "y": 0.5458844763792156,
+        "w": 0.05301675200462341,
+        "h": 0.04083529385653407,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3739750236272812,
+        "y": 0.5433711614077392,
+        "w": 0.04454098641872406,
+        "h": 0.04565957704247614,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5230473875999451,
+        "y": 0.5378803689458853,
+        "w": 0.0440213680267334,
+        "h": 0.0387048357742622,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.43456824868917465,
+        "y": 0.5369737686649445,
+        "w": 0.03658489137887955,
+        "h": 0.03308311305787215,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5843943059444427,
+        "y": 0.5422013805758569,
+        "w": 0.06979206204414368,
+        "h": 0.041466945077666795,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.4683224856853485,
+        "y": 0.5452176986202117,
+        "w": 0.01935809850692749,
+        "h": 0.023741959826337977,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.25440898537635803,
+        "y": 0.5528514336281158,
+        "w": 0.02434319257736206,
+        "h": 0.08343476773706705,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0077": {
+    "id": "img_new_0077",
+    "stage": "cars_repeat",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:49:56.222309+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.5611286163330078,
+        "y": 0.7026110338675312,
+        "w": 0.30152612924575806,
+        "h": 0.2973889661324688,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.783825695514679,
+        "y": 0.7743605448703262,
+        "w": 0.21588897705078125,
+        "h": 0.22563945512967376,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.22402524948120117,
+        "y": 0.6197194297991889,
+        "w": 0.06143727898597717,
+        "h": 0.04853140643614829,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5063897445321783,
+        "y": 0.6834656297342968,
+        "w": 0.16423450496713987,
+        "h": 0.2876884672639858,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0007": {
+    "id": "img_new_0007",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:52:59.607107+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.9311790466308594,
+        "y": 0.4983684221903484,
+        "w": 0.0686689019203186,
+        "h": 0.08309566974639887,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.015322188846766949,
+        "y": 0.3436809629201889,
+        "w": 0.058871385641396046,
+        "h": 0.030317336320877075,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.527044415473938,
+        "y": 0.3624751567840576,
+        "w": 0.06895112991333008,
+        "h": 0.02391846974690753,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.2722819745540619,
+        "y": 0.35147095719973254,
+        "w": 0.05883750319480896,
+        "h": 0.03035539885361987,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.46059292554855347,
+        "y": 0.3451743076244991,
+        "w": 0.05847972631454468,
+        "h": 0.02529987444480258,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.0001498882775194943,
+        "y": 0.37373835345109296,
+        "w": 0.025297268002759665,
+        "h": 0.03876225153605145,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.9178988933563232,
+        "y": 0.39561732610066724,
+        "w": 0.0515061616897583,
+        "h": 0.03754281997680664,
+        "attrs": []
+      },
+      {
+        "x": 0.3541545271873474,
+        "y": 0.3543280760447185,
+        "w": 0.06939324736595154,
+        "h": 0.030934373537699345,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6942582726478577,
+        "y": 0.35393385092417406,
+        "w": 0.046358078718185425,
+        "h": 0.02350318431854248,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.93423992395401,
+        "y": 0.38245884577433276,
+        "w": 0.049574434757232666,
+        "h": 0.03167617321014404,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.0002717187744565308,
+        "y": 0.32926106452941895,
+        "w": 0.046863634313922375,
+        "h": 0.023425857226053896,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.9307599663734436,
+        "y": 0.3473857641220093,
+        "w": 0.03393441438674927,
+        "h": 0.019644856452941895,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5778578519821167,
+        "y": 0.3507291078567505,
+        "w": 0.05247694253921509,
+        "h": 0.03371636072794598,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.2901840806007385,
+        "y": 0.33946104844411207,
+        "w": 0.055287301540374756,
+        "h": 0.02964230378468835,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.8977170586585999,
+        "y": 0.34813030560811353,
+        "w": 0.04333120584487915,
+        "h": 0.027503053347269716,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.44209757447242737,
+        "y": 0.3604351878166199,
+        "w": 0.05517446994781494,
+        "h": 0.021471351385116577,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6244113743305206,
+        "y": 0.36662442733844114,
+        "w": 0.04592627286911011,
+        "h": 0.018349679807821928,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6974377036094666,
+        "y": 0.3697055752078693,
+        "w": 0.05972182750701904,
+        "h": 0.019440926611423492,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.8375325202941895,
+        "y": 0.37776406606038404,
+        "w": 0.06434154510498047,
+        "h": 0.02643875281016034,
+        "attrs": []
+      },
+      {
+        "x": 0.7772108912467957,
+        "y": 0.3720588435729344,
+        "w": 0.058447420597076416,
+        "h": 0.021402979890505495,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7656610906124115,
+        "y": 0.3591994196176529,
+        "w": 0.05421340465545654,
+        "h": 0.025559420386950197,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7214500308036804,
+        "y": 0.3359515710423391,
+        "w": 0.051340728998184204,
+        "h": 0.031467386210958126,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.8417447805404663,
+        "y": 0.34450581669807434,
+        "w": 0.04244720935821533,
+        "h": 0.024267973999182405,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0024": {
+    "id": "img_new_0024",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:53:34.309384+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.22270784378051758,
+        "y": 0.5046555201212565,
+        "w": 0.07754349708557126,
+        "h": 0.16978473663330085,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.30185024738311766,
+        "y": 0.4974315961201985,
+        "w": 0.07746837139129642,
+        "h": 0.12952032089233395,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.25461769104003906,
+        "y": 0.496505578358968,
+        "w": 0.08256404399871825,
+        "h": 0.1588075319925944,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.18752559423446655,
+        "y": 0.5201001803080241,
+        "w": 0.06373904943466188,
+        "h": 0.2061808586120606,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5712682247161865,
+        "y": 0.42794860204060875,
+        "w": 0.06967544555664062,
+        "h": 0.0937967936197916,
+        "attrs": [
+          "group_of"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0028": {
+    "id": "img_new_0028",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:54:34.516056+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.6936326026916504,
+        "y": 0.7543660799662271,
+        "w": 0.14623775482177737,
+        "h": 0.12051388422648113,
+        "attrs": []
+      },
+      {
+        "x": 0.5317900896072387,
+        "y": 0.7667198181152344,
+        "w": 0.11990776062011721,
+        "h": 0.12117093404134117,
+        "attrs": []
+      },
+      {
+        "x": 0.7556868553161621,
+        "y": 0.6784348487854004,
+        "w": 0.11478800773620612,
+        "h": 0.0884239514668782,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3976616621017456,
+        "y": 0.6043065706888835,
+        "w": 0.06847803592681889,
+        "h": 0.06935567855834956,
+        "attrs": []
+      },
+      {
+        "x": 0.4763319969177246,
+        "y": 0.5696876207987468,
+        "w": 0.062318325042724665,
+        "h": 0.059640630086262976,
+        "attrs": []
+      },
+      {
+        "x": 0.7153300285339356,
+        "y": 0.5281326452891032,
+        "w": 0.06755337715148924,
+        "h": 0.05524231592814122,
+        "attrs": []
+      },
+      {
+        "x": 0.39286590814590455,
+        "y": 0.4974147160847982,
+        "w": 0.043471288681030285,
+        "h": 0.04511739412943522,
+        "attrs": []
+      },
+      {
+        "x": 0.5035910606384277,
+        "y": 0.5240683555603027,
+        "w": 0.056323003768920854,
+        "h": 0.05095877647399904,
+        "attrs": []
+      },
+      {
+        "x": 0.5844715356826782,
+        "y": 0.47674686113993325,
+        "w": 0.0401493549346924,
+        "h": 0.04013765652974444,
+        "attrs": []
+      },
+      {
+        "x": 0.47745213508605955,
+        "y": 0.43502464294433596,
+        "w": 0.031128978729248025,
+        "h": 0.02874348958333334,
+        "attrs": []
+      },
+      {
+        "x": 0.45267353057861326,
+        "y": 0.4766801357269287,
+        "w": 0.03700070381164555,
+        "h": 0.04002302487691245,
+        "attrs": []
+      },
+      {
+        "x": 0.30169105529785156,
+        "y": 0.46832469304402674,
+        "w": 0.032221484184265126,
+        "h": 0.035475858052571585,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.41422505378723146,
+        "y": 0.45827835400899253,
+        "w": 0.035136568546295155,
+        "h": 0.034336916605631485,
+        "attrs": []
+      },
+      {
+        "x": 0.8625662326812744,
+        "y": 0.5156429767608642,
+        "w": 0.06678037643432622,
+        "h": 0.06402883529663084,
+        "attrs": []
+      },
+      {
+        "x": 0.3381190299987793,
+        "y": 0.446329148610433,
+        "w": 0.027285647392272957,
+        "h": 0.029351234436035156,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.28732872009277344,
+        "y": 0.45282856623331713,
+        "w": 0.02690722942352297,
+        "h": 0.03188034693400066,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.42982537746429444,
+        "y": 0.40226748784383143,
+        "w": 0.019777500629425016,
+        "h": 0.021211020151774118,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.2776829957962036,
+        "y": 0.4302102645238241,
+        "w": 0.022746920585632324,
+        "h": 0.026102844874064113,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3259141206741333,
+        "y": 0.4338297526041666,
+        "w": 0.023703145980835005,
+        "h": 0.02604532241821289,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3425419181585312,
+        "y": 0.4096174558003744,
+        "w": 0.021941357851028465,
+        "h": 0.025169785817464208,
+        "attrs": []
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0047": {
+    "id": "img_new_0047",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:54:55.845889+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.0002466903766617179,
+        "y": 0.3227210362752279,
+        "w": 0.15806574954185634,
+        "h": 0.12313206990559894,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.7563875198364258,
+        "y": 0.4263702392578125,
+        "w": 0.24322710037231443,
+        "h": 0.35046367645263676,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.7191807508468628,
+        "y": 0.3286320686340332,
+        "w": 0.17753746509551996,
+        "h": 0.09781621297200521,
+        "attrs": []
+      },
+      {
+        "x": 0.1789400339126587,
+        "y": 0.3224890391031901,
+        "w": 0.17377908229827882,
+        "h": 0.07865994771321616,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.035625779628753663,
+        "y": 0.31408599217732747,
+        "w": 0.17990075349807738,
+        "h": 0.11880079905192059,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.00033659159671515224,
+        "y": 0.48715742429097486,
+        "w": 0.10078069746959956,
+        "h": 0.26227285067240397,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.2975499629974365,
+        "y": 0.3185008366902669,
+        "w": 0.11449851989746096,
+        "h": 0.06433792114257814,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0051": {
+    "id": "img_new_0051",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:56:05.361146+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.11599985510110855,
+        "y": 0.3417131106058757,
+        "w": 0.45029350370168686,
+        "h": 0.3890299002329509,
+        "attrs": []
+      },
+      {
+        "x": 0.38219062611460686,
+        "y": 0.3386230071385701,
+        "w": 0.2929479666054249,
+        "h": 0.20570194721221932,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5097956210374832,
+        "y": 0.3369146045297384,
+        "w": 0.21532945334911346,
+        "h": 0.13785517650345963,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5964510142803192,
+        "y": 0.33682970205942797,
+        "w": 0.15530702471733093,
+        "h": 0.09406256675720215,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6567817032337189,
+        "y": 0.3355855134626229,
+        "w": 0.1195535659790039,
+        "h": 0.07708500449856126,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7108675539493561,
+        "y": 0.31735438108444214,
+        "w": 0.08894681930541992,
+        "h": 0.052949368953704834,
+        "attrs": [
+          "group_of",
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0057": {
+    "id": "img_new_0057",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:56:26.345089+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.5200810730457306,
+        "y": 0.4635897549715909,
+        "w": 0.09857529401779175,
+        "h": 0.07981899406902954,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5220166444778442,
+        "y": 0.46347462047230115,
+        "w": 0.19884085655212402,
+        "h": 0.10671254267091278,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5389047265052795,
+        "y": 0.4743939173186629,
+        "w": 0.09229415655136108,
+        "h": 0.09081695646134985,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0058": {
+    "id": "img_new_0058",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:57:13.324553+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.4682243764400482,
+        "y": 0.6139367962163215,
+        "w": 0.5275889337062836,
+        "h": 0.38606320378367853,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.0007002830388955772,
+        "y": 0.6773216269932185,
+        "w": 0.5150492310640402,
+        "h": 0.32231341499037763,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.0739859789609909,
+        "y": 0.628664033503826,
+        "w": 0.20332081615924835,
+        "h": 0.07180721249398603,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.23595025133288922,
+        "y": 0.6719580941792929,
+        "w": 0.6032881066394902,
+        "h": 0.32804190582070714,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0069": {
+    "id": "img_new_0069",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:58:31.536484+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.5244112014770508,
+        "y": 0.617855732042419,
+        "w": 0.09442770481109619,
+        "h": 0.11246043006695604,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.24018625915050507,
+        "y": 0.6495774120878963,
+        "w": 0.11070649325847626,
+        "h": 0.13959883524875139,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5877079367637634,
+        "y": 0.699311376666743,
+        "w": 0.405900776386261,
+        "h": 0.23889495760115012,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.5823380947113037,
+        "y": 0.6350957249616248,
+        "w": 0.2383471131324768,
+        "h": 0.14358945606041518,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6757664084434509,
+        "y": 0.5612363843274606,
+        "w": 0.019704043865203857,
+        "h": 0.01801776606316441,
+        "attrs": []
+      },
+      {
+        "x": 0.5852222735028099,
+        "y": 0.7936091798528271,
+        "w": 0.41477772649719014,
+        "h": 0.20639082014717292,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0072": {
+    "id": "img_new_0072",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T17:59:12.260734+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.7314335107803345,
+        "y": 0.6545701236668919,
+        "w": 0.268438458442688,
+        "h": 0.344574354960422,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.5549067705869675,
+        "y": 0.6102239211633408,
+        "w": 0.0721384733915329,
+        "h": 0.10839819139049901,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6788753867149353,
+        "y": 0.5781196303381598,
+        "w": 0.21552753448486328,
+        "h": 0.3158226572523368,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6142008304595947,
+        "y": 0.5981904866059156,
+        "w": 0.05973845720291138,
+        "h": 0.17541025111402575,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6413982212543488,
+        "y": 0.587555625221946,
+        "w": 0.07258340716362,
+        "h": 0.2337158963827094,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5251256823539734,
+        "y": 0.593232006621151,
+        "w": 0.046540796756744385,
+        "h": 0.07521307713125458,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.35202062502503395,
+        "y": 0.596342651725165,
+        "w": 0.02695893496274948,
+        "h": 0.034595299326429574,
+        "attrs": []
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0074": {
+    "id": "img_new_0074",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T18:01:06.959555+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.8379599452018738,
+        "y": 0.5493837775131406,
+        "w": 0.08506917953491211,
+        "h": 0.05764024611684871,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.46423932909965515,
+        "y": 0.5995938555483122,
+        "w": 0.21762141585350037,
+        "h": 0.20631322472230207,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6516219973564148,
+        "y": 0.5705501842122823,
+        "w": 0.3481130003929138,
+        "h": 0.3099099358497249,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.29533901810646057,
+        "y": 0.5542410250248953,
+        "w": 0.0886000394821167,
+        "h": 0.0791046302985895,
+        "attrs": []
+      },
+      {
+        "x": 0.6404861211776733,
+        "y": 0.7225155723862516,
+        "w": 0.3591575622558594,
+        "h": 0.27068225594920337,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.6102983951568604,
+        "y": 0.5752998181617526,
+        "w": 0.1600136160850525,
+        "h": 0.1563176920786794,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6745022237300873,
+        "y": 0.5685539095223185,
+        "w": 0.141638845205307,
+        "h": 0.09068673293004681,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.43642450869083405,
+        "y": 0.5197627785641323,
+        "w": 0.02650986611843109,
+        "h": 0.03699534512694025,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5419302582740784,
+        "y": 0.5259698173532975,
+        "w": 0.06156796216964722,
+        "h": 0.05969081883674853,
+        "attrs": []
+      },
+      {
+        "x": 0.0014766693348065019,
+        "y": 0.815573573269136,
+        "w": 0.45078477857168764,
+        "h": 0.17967330391240963,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.1270809769630432,
+        "y": 0.5399800725428097,
+        "w": 0.07080341875553131,
+        "h": 0.037222683038097504,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.41527141204394147,
+        "y": 0.6482814051903978,
+        "w": 0.22558831435823712,
+        "h": 0.2543242602064525,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.21407110795522336,
+        "y": 0.6975054085196052,
+        "w": 0.2946874049256706,
+        "h": 0.2967117179093772,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0075": {
+    "id": "img_new_0075",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T18:01:30.420362+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.3864970088005066,
+        "y": 0.5049237410227457,
+        "w": 0.23827673196792604,
+        "h": 0.2958627541859945,
+        "attrs": []
+      },
+      {
+        "x": 0.39271624088287355,
+        "y": 0.4836869398752848,
+        "w": 0.0974189043045044,
+        "h": 0.12396470705668133,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.37585513591766356,
+        "y": 0.43214391072591146,
+        "w": 0.11350834369659424,
+        "h": 0.14738076527913407,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3581703662872314,
+        "y": 0.46074298222859705,
+        "w": 0.030636930465698264,
+        "h": 0.08984409968058271,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3428361177444458,
+        "y": 0.3857335408528646,
+        "w": 0.031017303466796875,
+        "h": 0.04545491536458329,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0076": {
+    "id": "img_new_0076",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T18:04:03.557588+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.4552549658632698,
+        "y": 0.8767143487930298,
+        "w": 0.2222309504086671,
+        "h": 0.12306350469589233,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.00013868889806906848,
+        "y": 0.7998698353767395,
+        "w": 0.24319127377920138,
+        "h": 0.19548708200454712,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.16202457909010723,
+        "y": 0.49031224846839905,
+        "w": 0.12733484083606347,
+        "h": 0.06713533401489258,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 2.6089040961258572e-05,
+        "y": 0.5855051279067993,
+        "w": 0.12469371529214106,
+        "h": 0.12146815657615662,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.3819457470846316,
+        "y": 0.6433003544807434,
+        "w": 0.16251648486184933,
+        "h": 0.12148502469062805,
+        "attrs": []
+      },
+      {
+        "x": 0.5670708798942677,
+        "y": 0.5115306526422501,
+        "w": 0.08773678418827903,
+        "h": 0.08257518708705902,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.46977990114094575,
+        "y": 0.5042797923088074,
+        "w": 0.10359889950570472,
+        "h": 0.08548611402511597,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7756946373545179,
+        "y": 0.5366297960281372,
+        "w": 0.08416578007583396,
+        "h": 0.060401737689971924,
+        "attrs": []
+      },
+      {
+        "x": 0.6529733428507606,
+        "y": 0.5382094532251358,
+        "w": 0.10189635872491298,
+        "h": 0.0728812962770462,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.4580374910684625,
+        "y": 0.5948516130447388,
+        "w": 0.11007581917771148,
+        "h": 0.07254230976104736,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.2658751367473882,
+        "y": 0.5012304037809372,
+        "w": 0.1111061789772727,
+        "h": 0.06894160807132721,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.0001369554800721557,
+        "y": 0.5305730849504471,
+        "w": 0.08338619912824323,
+        "h": 0.06403379142284393,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.00029663702260014597,
+        "y": 0.4655998945236206,
+        "w": 0.09829939329379465,
+        "h": 0.06874874234199524,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.3253292855629124,
+        "y": 0.5824926793575287,
+        "w": 0.11288013626053883,
+        "h": 0.08296984434127808,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.22682263774256556,
+        "y": 0.6232061386108398,
+        "w": 0.18297214452122662,
+        "h": 0.1277960240840912,
+        "attrs": []
+      },
+      {
+        "x": 0.16468532483948292,
+        "y": 0.8360894322395325,
+        "w": 0.2814409474123958,
+        "h": 0.16391056776046753,
+        "attrs": [
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.08035919883034447,
+        "y": 0.4772863835096359,
+        "w": 0.10692230067994236,
+        "h": 0.06879182159900665,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.35673697463228554,
+        "y": 0.5181314796209335,
+        "w": 0.10124810629925773,
+        "h": 0.05962096154689789,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.08104080468678404,
+        "y": 0.5494796186685562,
+        "w": 0.12391413132116591,
+        "h": 0.09868358075618744,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5407379687356809,
+        "y": 0.6548101902008057,
+        "w": 0.14674815963789867,
+        "h": 0.12738418579101562,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.4108954454796755,
+        "y": 0.49446748197078705,
+        "w": 0.07253412487220201,
+        "h": 0.058026090264320374,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.0846878062944608,
+        "y": 0.6008155941963196,
+        "w": 0.1924748966071613,
+        "h": 0.1210019588470459,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5996192193800404,
+        "y": 0.6086064279079437,
+        "w": 0.09869753929876512,
+        "h": 0.06646722555160522,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0,
+        "y": 0.38541334867477417,
+        "w": 0.11917643393239667,
+        "h": 0.03878489136695862,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.7671536084843521,
+        "y": 0.49182961881160736,
+        "w": 0.06702237394897814,
+        "h": 0.04657137393951416,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.211700528947489,
+        "y": 0.5671467036008835,
+        "w": 0.1064537249702163,
+        "h": 0.07047812640666962,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5335603417539178,
+        "y": 0.4650534391403198,
+        "w": 0.08637210700518916,
+        "h": 0.05850343406200409,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3475090093976242,
+        "y": 0.45510420203208923,
+        "w": 0.06635715115454888,
+        "h": 0.03990337252616882,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6268617512543531,
+        "y": 0.4721359461545944,
+        "w": 0.07845612914681077,
+        "h": 0.0630931407213211,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.22815473897715818,
+        "y": 0.4015721380710602,
+        "w": 0.06086055274583027,
+        "h": 0.031650543212890625,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.47228849528472094,
+        "y": 0.46702226996421814,
+        "w": 0.07405862220920778,
+        "h": 0.04590138792991638,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7063546278609558,
+        "y": 0.4937988817691803,
+        "w": 0.0647800031645207,
+        "h": 0.041757673025131226,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.40461771229495047,
+        "y": 0.45510081946849823,
+        "w": 0.07668159015017867,
+        "h": 0.04975409805774689,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.13533072597470103,
+        "y": 0.4233022630214691,
+        "w": 0.09307596201071641,
+        "h": 0.04861629009246826,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.07342557823203526,
+        "y": 0.36933472752571106,
+        "w": 0.12460359030804674,
+        "h": 0.044684797525405884,
+        "attrs": [
+          "group_of",
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.79028476927637,
+        "y": 0.45610615611076355,
+        "w": 0.04296713910144801,
+        "h": 0.03588506579399109,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.28152492668621704,
+        "y": 0.328125,
+        "w": 0.47067448680351903,
+        "h": 0.0966796875,
+        "attrs": [
+          "group_of",
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0079": {
+    "id": "img_new_0079",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T18:04:39.984711+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.20087434351444244,
+        "y": 0.36351613203684496,
+        "w": 0.3009241074323654,
+        "h": 0.15544700622558588,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.5217564702033997,
+        "y": 0.3643559440970421,
+        "w": 0.11270606517791748,
+        "h": 0.08291329691807431,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6273961067199707,
+        "y": 0.3520723506808281,
+        "w": 0.07528027892112732,
+        "h": 0.06466195732355118,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.016086841002106667,
+        "y": 0.39731345574061083,
+        "w": 0.33050248585641384,
+        "h": 0.16686175266901654,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.3339183032512665,
+        "y": 0.35102881491184235,
+        "w": 0.20489433407783508,
+        "h": 0.130598987142245,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.7104603052139282,
+        "y": 0.357987364133199,
+        "w": 0.04578131437301636,
+        "h": 0.0356440544128418,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.4582231044769287,
+        "y": 0.3688717484474182,
+        "w": 0.11520105600357056,
+        "h": 0.08624086777369183,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.6023749709129333,
+        "y": 0.3601908286412556,
+        "w": 0.08084779977798462,
+        "h": 0.07473679383595788,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  },
+  "img_new_0088": {
+    "id": "img_new_0088",
+    "stage": "cars_main_remaining",
+    "note": "",
+    "provenance": "human_review_of_machine_proposal",
+    "reviewed_at": "2026-12-08T18:06:04.257037+00:00",
+    "attribute_revision": "frame203-yolo26n:8.4.230:img960+pilot-attrs-v2",
+    "boxes": [
+      {
+        "x": 0.17435544729232788,
+        "y": 0.9011030594507852,
+        "w": 0.08590447902679443,
+        "h": 0.06448952356974291,
+        "attrs": []
+      },
+      {
+        "x": 0.09582687169313431,
+        "y": 0.8164825439453125,
+        "w": 0.07042782753705978,
+        "h": 0.049793362617492676,
+        "attrs": []
+      },
+      {
+        "x": 0.24506795406341553,
+        "y": 0.858651558558146,
+        "w": 0.08640500903129578,
+        "h": 0.058719118436177616,
+        "attrs": []
+      },
+      {
+        "x": 0.1857081800699234,
+        "y": 0.7738084395726523,
+        "w": 0.07637234032154083,
+        "h": 0.043625593185424805,
+        "attrs": []
+      },
+      {
+        "x": 0.3270398676395416,
+        "y": 0.8026973406473794,
+        "w": 0.060159504413604736,
+        "h": 0.04788839817047119,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.011936533264815807,
+        "y": 0.7197834253311157,
+        "w": 0.05557642597705126,
+        "h": 0.0354898373285929,
+        "attrs": []
+      },
+      {
+        "x": 0.28924378752708435,
+        "y": 0.8391702175140381,
+        "w": 0.06785330176353455,
+        "h": 0.0479961633682251,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.0001876970927696675,
+        "y": 0.6707030137379966,
+        "w": 0.03034781085443683,
+        "h": 0.03373519579569495,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.01703242026269436,
+        "y": 0.6657013893127441,
+        "w": 0.0400994997471571,
+        "h": 0.027568181355794308,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.042237475514411926,
+        "y": 0.6591615676879883,
+        "w": 0.03313733637332916,
+        "h": 0.02545650800069177,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.05941569805145264,
+        "y": 0.6485932668050132,
+        "w": 0.03304092586040497,
+        "h": 0.027378280957539802,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.09034570306539536,
+        "y": 0.7425760428110757,
+        "w": 0.05688606947660446,
+        "h": 0.035257577896118164,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.13039666414260864,
+        "y": 0.7360926469167075,
+        "w": 0.05387668311595917,
+        "h": 0.029488801956176758,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.12249130010604858,
+        "y": 0.5096647143363953,
+        "w": 0.026738762855529785,
+        "h": 0.01854052146275842,
+        "attrs": []
+      },
+      {
+        "x": 0.15732663869857788,
+        "y": 0.7237008412679038,
+        "w": 0.048489317297935486,
+        "h": 0.020349542299906376,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.02609005942940712,
+        "y": 0.7796741724014282,
+        "w": 0.06751814857125282,
+        "h": 0.03673851490020752,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.2662709057331085,
+        "y": 0.6788132985432944,
+        "w": 0.04479271173477173,
+        "h": 0.02229154109954834,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.06906215101480484,
+        "y": 0.767695426940918,
+        "w": 0.05041280388832092,
+        "h": 0.026050090789794922,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 1.2109576346119866e-05,
+        "y": 0.8012521266937256,
+        "w": 0.04245591297876672,
+        "h": 0.0340902407964071,
+        "attrs": [
+          "occluded",
+          "truncated"
+        ]
+      },
+      {
+        "x": 0.23919239915042756,
+        "y": 0.6878837057599777,
+        "w": 0.0545580988149576,
+        "h": 0.025069957377767627,
+        "attrs": []
+      },
+      {
+        "x": 0.20806042635337701,
+        "y": 0.6952813903905761,
+        "w": 0.04931802141314651,
+        "h": 0.025480965986873994,
+        "attrs": [
+          "occluded"
+        ]
+      },
+      {
+        "x": 0.19634738686108866,
+        "y": 0.7137756490004037,
+        "w": 0.04931802141314651,
+        "h": 0.024659011479770232,
+        "attrs": [
+          "occluded"
+        ]
+      }
+    ],
+    "uncertain": false
+  }
+}

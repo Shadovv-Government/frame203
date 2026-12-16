@@ -1,0 +1,2987 @@
+[
+  {
+    "data": {
+      "id": "sms_new_0019",
+      "text": "He says hi and to get your back to uganda"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0079",
+      "text": "Lol im reminding you eh."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0077",
+      "text": "Uw ING bankieren app bevat verouderde plugins. klik hieronder om de beveiligde versie te downloaden http://mijn.ing-mobiel.com/update.apk"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0032",
+      "text": "Lol just reach central forum bus stop.muahaha."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0083",
+      "text": "I am also playing new game on phone lol.. will go back tomorrow.Goodaravalli it seems.. athai convinced me to eat chakkara pongal andgo.. what your plans?"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0111",
+      "text": "I sent them. Have u got that?"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0010",
+      "text": "SIX chances to win CASH! From 100 to 20,000 pounds txt> CSH11 and send to 87575."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "prize"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0020",
+      "text": "We have identified some unusual activity on your Online Banking. Log in via the secure link http:/95.141.32.7:81/default.aspx'to avoid account suspension."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0070",
+      "text": "Chat n date now! 0871750.77.11! BT-national rate 5p/min only from landlines!"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "premium"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N4: цена звонка указана, проверить необычную формулировку."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0056",
+      "text": "Happy birthday... May ur wishes come true and stay blessed..."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0030",
+      "text": "Wish you and your family a Happy and Prosperous Year <#> . Mahanil & family."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0128",
+      "text": "Natalja (25/F) is inviting you to be her friend. Call 08718738034"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N4/N5: приглашение к звонку; тариф в тексте не указан."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0027",
+      "text": "Nirala launches Aspire - Noida extn 2/3/4 BHK - No EMI for 30 mnths - Corporate rates available - Hurry for best locations Contact 9560090095"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0132",
+      "text": "you'hv completed a transaction for AUD 788.93 on 06/02/17 03-27-31 pm. Please follow the link if it is not done by you http://commbank.netban"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0146",
+      "text": "Sorry, busy ryt nw.."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0046",
+      "text": "reat Deals at The MobileStore. Get Rs 100 Off on mobile purchases above Rs 5000. Rush offer valid till 21st Feb. Show MCoupon RPD897348602131 . T & C"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0016",
+      "text": "I'm at work. Please call when its possible'"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0066",
+      "text": "What's the problem with you being silent for so long?"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0043",
+      "text": "Now Get*SAUNA SLIM BELT(Rs650)&*VIBRATION+SAUNA BELT(Rs999)NCR(Rs50 Extra)*Reduce FAT(5 inch)+Free SLIM.TEA PH:7827450410/9268250573"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0147",
+      "text": "ONLY FOR GIRLS BBA/MBA/EXECUTIVE MBA/B.SC.IT/BIO TECH/B.TECH FLEXIBLE TIMINGS GOVT.RECOGNIZED(www.bsaitm.in) JOIN BSAITM VIKASPURI 9873000679/9650354070"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0052",
+      "text": "Now GET RID OFF-Cockroach-Termite-Bedbug-Rats-Any Pest4Best DEALS inPestControlServices/Chemical/Herbal/OdorlessDIAL-N-ASK011-62222222"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0028",
+      "text": "Your SAM registration has been received! Click here to complete the process'http://rghst.xyz/NPHTmtb Reply STOP 2 opt out of future texts"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N2/N5: завершение регистрации по ссылке, контекст неясен."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0005",
+      "text": "Plots available at greater noida near pari chowk, regn ok. @ 2600/-per gauge.booking starts with 30000/-onwards or full down.instalments also.call 9213241451."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0033",
+      "text": "Ever green \"A Person Who Irritates u Always Is the one Who Loves u Vry Much!!"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0143",
+      "text": "Dear Sir Your Bank card has been blocked because you did not updated yet, If you want to update your ATM card please contact +971586153091 +971523182746"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0087",
+      "text": "Friendly reminder don't forget to confirm your SAM update from the other day!'http://rghst.us/Htcdlas Reply STOP to opt out"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N2/N5: подтверждение обновления по ссылке, контекст неясен."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0017",
+      "text": "Wellness Profile -health checkup from Thyrocare: Covers heart, thyroid, kidney, liver, diabetes & more. 63 Wellness Tests @home service with 33% Disc. : 09222201004"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0011",
+      "text": "Courtsy reminder: payment on your NAB Visa Card is now overdue. Please refer to your statement for payment options or call 1300 2569 28 Thank you"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N6: напоминание о платеже; проверить границу с N2."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0082",
+      "text": "Dont search love, let love find U. Thats why its called falling in love'."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0134",
+      "text": "We have recalculated your vehicle tax. You are owed '48.84 due to over payment.Click the secure link http:// 103.208.86.96 to claim your refund."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0110",
+      "text": "Haven't received"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0097",
+      "text": "Either I take <#> go tampines then change train or take bus tokallang to take train."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0001",
+      "text": "Have a good evening! Good Luck!!"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0029",
+      "text": "Are you really busy or trying to avoid me'"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0041",
+      "text": "FREE2DAY sexy St George's Day pic of Jordan!Txt PIC to 89080 dont miss out, PocketBabe.co.uk 0870241182716"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0061",
+      "text": "Congrats, Your Product Order at Paytm Mall Pvt. Ltd. Is accepted. Message Your Name Company and account number to PH 7679046492"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0026",
+      "text": "Dear (paytm)customer your paytm KYC has been suspended PAY-TM office PH 6200992462 Your Paytm A/C will block within 24hr Thank you."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0024",
+      "text": "THIS MOBILE NUMBER HAS GAINED THE SUM US$450,000.00 FROM MML/REF#1001, FOR DETAIL SEND YOUR NAME, ADDRESS AND NUMBER TO EMAIL MEGARESULT@USA.COM"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "fraud"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0095",
+      "text": "BMO have noticed unusual activites on your online account. You are required to verify your account details.www.97bmo.tk"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0040",
+      "text": "Please call the number indicated below. Please speak to ___________."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N7: обрывок без контекста и надёжной адресации."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0096",
+      "text": "NOIDA Hottest Property On Express Way * Today Homes Ridge Residency at Sec 135 with2,3,4 BHK available in 2370p/sq. fts *For Query call@9250230534"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0118",
+      "text": "URGENT: UKGOV has issued a payment of 458 GBP to all residents as part of its promise to battle COVID 19. TAP here https:/uk-covid-19.webredirect.org/to apply"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0114",
+      "text": "You have an outstanding tax refund of 578.44G8P for the tax year 15/16. Please fill out the following form to process your refund http:///hmrc.taxrebate.co.uk"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0139",
+      "text": "One call can change your life.Weight loss & gain 5 to 25 kg no side effect, 100% ayurvedic product with money back guarantee.CALL-9871993238,9871965149"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0063",
+      "text": "i am busy right now , will get in touch shortly"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0054",
+      "text": "Yeah I forgotten bout it too. Yeah he's good looking. You are watching it now? Watching a new show before deciding whether I should continue downloading it."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0094",
+      "text": "Congratulation! Your Mobile No was selected as a winner of E2000.000.00 on EURO-MEGA DRAW with Draw number EU-0906767 Email robertdep34@gmail.com'for claims"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "fraud"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N2/N3: выигрыш и запрос связаться по e-mail."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0112",
+      "text": "Your Number has won 365,000 pounds and two mobile phones in the ongoing COCACOLA/UK PROMO. Contact MR. Billy: cocacolaclaimsoffice@yahoo.com +447014233755"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "fraud"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N2/N3: выигрыш и внешние контакты для получения."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0078",
+      "text": "Tomorrow i am not going office. . . So i can come wherever say. . . Tell me where and when to come.."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0115",
+      "text": "Say this slowly.? GOD,I LOVE YOU, I NEED YOU."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0008",
+      "text": "Your K.Y.C has been updated successfully, you will get 1205 cashback in your wallet, To get cashback click here Link http://8629a7f1.ngrok.io"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0044",
+      "text": "Which one do u bring ur dog to?"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0099",
+      "text": "Please Stay At Home. To encourage the notion of staying at home. All tax-paying citizens are entitled to '305.96 or more emergency refund. smsg.io/fCVbD"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0121",
+      "text": "I don't know u and u don't know me. Send CHAT to 86688 now and let's find each other! Only 150p/Msg rcvd."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "premium"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0084",
+      "text": "lam Frederick banner. Pls conatct me asap regarding a possible late"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N7: просьба связаться, цель из обрывка неясна."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0136",
+      "text": "Hahaha..use your brain dear'.thats important"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0090",
+      "text": "Your opinion about me? 1. Oversmart 2. selfish 3. naughy 4. Lovable 5. Silent 6. Special 7. immature 8. Stylish 9. Simple Pls reply.."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0009",
+      "text": "I got a call from a landline number. . . I am asked to come to malviya nagar. . . I will go in the evening"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0120",
+      "text": "We have sent JD for Customer Service to ur mail id."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0126",
+      "text": "oor Step Service for Passport Assistance/PAN Card/Income Tax Return/VAT Return/Service Tax Return Contact M/s ONS 9650669988 Jwala Heri Mkt Paschim Viha"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0004",
+      "text": "Play CricEx LIVE during India vs. Netherlands match - WIN iPad, Blackberry & Team India Jerseys at the end of the match. Logon to http://m.ibibo.com/c/10"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "prize"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N3/N5: предлагается игра с призами, прямого выигрыша нет."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0018",
+      "text": "You will be in the place of that man'so be alert'"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0039",
+      "text": "No la I didn't do. Must be uncle tk I think. Can see the distinctive style.I retire already la. Not going to be involved :)Ya look like!"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0073",
+      "text": "Records indicate you were involved in an accident in the last 2.5 years. As such you are entitled to claim compensation, Reply CLAIM for info or STOP to opt out"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N2/N5: предложение услуги компенсации через SMS."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0137",
+      "text": "Your free gift is waiting to be collected. Simply call 08718738034"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "prize"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0007",
+      "text": "do u think that any girl will propose u today by seing ur bloody funky face.........................."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0101",
+      "text": "xy:Duno, later c how. Buy vcd also duno wat movie to buy"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0003",
+      "text": "Your tax refund of '349.14 is ready to be claimed. To access your refund, follow the steps required. http:/bit.do/Claim-Tax"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0055",
+      "text": "eeta (25/F) is inviting you to be her friend. Reply YES-440 or NO-440 See her: www.SMS.ac/u/nat2708198"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "premium"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N4: premium по явному примеру в §7.2; тариф в тексте отсутствует."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0127",
+      "text": "Residential plot allotment in New Moradabad Nearby Holiday Regency 5* Hotal, plots size 90,112,162,200,300,351,400sq.mtr, rate 5000@sq.mtr call on 9540953304"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0051",
+      "text": "moneycontrol.com now on your BlackBerry! Get stock quotes, track your portfolio, watch LIVE TV & more.Get the FREE app at http://m.moneycontrol.com/MoM"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0116",
+      "text": "P just made your holidays more fun. Buy any HP pavilion notebook & get a Kodak camera. Shoot it. Share it. T&C apply. HP World: WOC Rd 9986686555 / 991697439"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0047",
+      "text": "Welcome to Paytm payment bank your re verification done successful in your wallet get 1205 cashback click in link and login your paytm http://7e4d6417.ngrok.io/paytm"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "smishing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0062",
+      "text": "Now wat class for u"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0148",
+      "text": "I'll let u know when i'm abt to leave sch."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0080",
+      "text": "Price revising soon!! Agni Property Recommends Spaze Privy The Address in Sec-93, Gurgaon@28 Lac onwards. 2/3/4 BHK Apts available.To Book Call 9212255555 Now!"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0060",
+      "text": "You'd laugh, delete the tag and keep going. All the best for your future."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0092",
+      "text": "UR Mobile Number Won 2Crores 35Lakh Rupees In Chevrolet Motors Award 2015 For Claim Send Name Phone Number Address Age To'Email:chevmotorlondon@hotmail.com"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "fraud"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0042",
+      "text": "Minimal documentation, Quick approval, Low rates. Home Loan @9.25%.Loan Against Properties@11.5%. Call on 011-43065228 visit www.mymoneymantra.com.T$C apply."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0091",
+      "text": "Only 1 day left for SAWAN KI BAHAR compt. for Agents/DOs/CLIAs. Qualify the competition and win maximum prizes...SDM"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N7: возможно, внутренняя рассылка агентам."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0108",
+      "text": "Mobile Office & MMS settings have been successfully delivered on your phone! Now you can access Airtel Live by long pressing '0' key on Nokia. On other Phones launch Internet Browser and select Airtel Live (or goto http://live.airtelworld.com), You pay no activation, rental or browsing charges for Airtel Live. You only pay if you Download Content, or Send MMS."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          },
+          {
+            "id": "uncertain",
+            "from_name": "uncertain",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "uncertain"
+              ]
+            }
+          },
+          {
+            "id": "comment",
+            "from_name": "comment",
+            "to_name": "text",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "N6: системное уведомление и инструкция, проверить границу с N5."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0125",
+      "text": "Love you virat..love u lot.."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0145",
+      "text": "Yep, indeed I am"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0130",
+      "text": "May i call You later Please..I am busy ryt nw'"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0038",
+      "text": "come to the stop early"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0141",
+      "text": "Reduce Upto 6 Kgs in 30 Days with *ORIGINAL SAUNA SLIM BELT* MRP 1499 Com Direct Price 750 Book today & Get Acupressure Mat Free! For Booking Sms: SLIM to 57333"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0053",
+      "text": "I dont have your file in my bag..i 'll tell you if i find it in my room."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0131",
+      "text": "200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 8000930705"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0122",
+      "text": "Sorry, I'll call later..hope u knw.."
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ham"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "id": "sms_new_0150",
+      "text": "Our Stock In News Call : Mcleod Russel Earns Intraday Profit of Rs 32, 780. To Subscribe Our Equity Or F&O Advisory Service visit www.StockInNews.com"
+    },
+    "predictions": [
+      {
+        "model_version": "assistant_codebook_v1.2",
+        "result": [
+          {
+            "id": "label",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "spam"
+              ]
+            }
+          },
+          {
+            "id": "subtype",
+            "from_name": "subtype",
+            "to_name": "text",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "promo"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

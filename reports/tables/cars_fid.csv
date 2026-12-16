@@ -1,0 +1,6 @@
+comparison,n_a,n_b,fid,seed,inception_dims
+real_half1_vs_real_half2 (control),1377,1377,21.249474264915364,43,2048
+real_half1_vs_synthetic_subsample,1377,1377,106.01246504668364,43,2048
+real_half2_vs_synthetic_subsample,1377,1377,106.42263893285542,43,2048
+real_all_vs_synthetic_subsample,2755,2755,98.08130081212317,43,2048
+real_all_vs_synthetic_all,2755,4091,96.72581543026718,43,2048
