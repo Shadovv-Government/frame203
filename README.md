@@ -1,92 +1,62 @@
-# frame203
+# Сравнение способов обогащения данных
 
-Курсовая работа «Сравнительный анализ влияния ручного и искусственного обогащения данных на качество и устойчивость обучения моделей машинного обучения».
+Курсовая работа по дисциплине «Фреймворки Python для анализа данных». МАИ, институт № 8, группа 203. Якунченков Кирилл Андреевич, Графов Григорий Павлович.
 
-Студенты: Якунченков К. А., Графов Г. П.
+[Отчёт](report/main.pdf) · [Исходный текст](report/main.tex) · [Журнал](https://docs.google.com/spreadsheets/d/1wn3qrEvD4HWkhzXY1EhojdtxA9DBfmoZbLYiY-jBHgU/edit) · [Кодбук](docs/03_codebook_v1.3.pdf) · [Сводные результаты](notebooks/08_results_summary.ipynb)
 
-Журнал: <https://docs.google.com/spreadsheets/d/1wn3qrEvD4HWkhzXY1EhojdtxA9DBfmoZbLYiY-jBHgU/edit?usp=sharing>
+## Результаты
 
-## Передача проекта
+Каждая модель обучена с нуля на семи вариантах данных и пяти групповых разбиениях. В таблице приведены средние значения на тестовой части.
 
-[Инструкция восстановления и запуска](docs/09_handoff.md) · [Рабочие данные и результаты](https://drive.google.com/drive/folders/1UKOs-_oDAsluiZdJo-lLc1Xe1lhAHsb1)
+| Вариант | SMS, macro-F1 | Cars, mAP50–95 |
+|---|---:|---:|
+| Малый исходный набор R | 0,9488 | 0,0507 |
+| R + реальные данные H | 0,9555 | 0,0716 |
+| R + синтетика в объёме H | 0,9538 | 0,0786 |
+| R + 300 синтетических примеров | 0,9530 | 0,2001 |
+| R + H + 300 синтетических примеров | 0,9596 | 0,2174 |
+| Полный R | 0,9712 | 0,4775 |
+| Полный R + вся принятая синтетика | 0,9699 | 0,5594 |
 
-## Наборы данных
+## Материалы и данные
 
-[Материалы промежуточной сдачи](https://drive.google.com/drive/folders/1Jqkw4sQtOR8rJNyGxexAo2-O_xVQ8aFP) · [Архив данных и разметки](https://drive.google.com/file/d/1hob2zzeKdkTNSeZA5WCQ0TzLKObkU0lu/view?usp=drivesdk)
+[Архив исходных таблиц и пилота](https://drive.google.com/file/d/1hob2zzeKdkTNSeZA5WCQ0TzLKObkU0lu/view) · [Папка промежуточной сдачи](https://drive.google.com/drive/folders/1Jqkw4sQtOR8rJNyGxexAo2-O_xVQ8aFP) · [Снимки Label Studio](labeling/screenshots)
 
-Распакуйте архив в корень репозитория. Данные, задачи Label Studio, независимые выгрузки, таблицы сверки, gold и пообъектные отчёты хранятся на Google Диске. В Git остаются код, конфигурации, ноутбуки, сводные метрики и примеры интерфейса.
+| Источник | Объём | Лицензия |
+|---|---|---|
+| [UCI SMS Spam Collection](https://doi.org/10.24432/C5CC84) | 5 574 сообщения, после очистки 5 171 | CC BY 4.0 |
+| [Open Images V7](https://storage.googleapis.com/openimages/web/download_v7.html) | 5 095 фотографий Car, после фильтрации 4 658 | аннотации CC BY 4.0, выбранные фото CC BY 2.0 |
+| [NUS SMS Corpus](https://doi.org/10.25540/WVM0-4RNX) и [SMS Phishing Dataset](https://doi.org/10.17632/f45bkkt8pr.1) | 40 и 110 SMS, в обучении 149 | CC BY 4.0 |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | 54 фотографии, в обучении 44 | пофайловые сведения в манифесте |
 
-
-| Набор | Источник | Лицензия | Расположение |
-|---|---|---|---|
-| UCI SMS Spam Collection | DOI 10.24432/C5CC84 | CC BY 4.0 | `data/raw/sms/` |
-| Open Images V7, validation, класс Car | <https://storage.googleapis.com/openimages/web/download_v7.html> | аннотации CC BY 4.0, изображения CC BY 2.0 | `data/raw/openimages/` |
-| NUS SMS Corpus | DOI 10.25540/WVM0-4RNX | CC BY 4.0 | `data/interim/sms_enrichment/` |
-| SMS Phishing Dataset (Mishra, Soni) | DOI 10.17632/f45bkkt8pr.1 | CC BY 4.0 | `data/interim/sms_enrichment/` |
-| Wikimedia Commons | ссылка на каждый файл в манифесте | CC0, Public domain, CC BY, CC BY-SA | `data/processed/images_new_v1/` |
-
-## Структура проекта после распаковки
-
-```
-data/interim/sms_enrichment/   манифест 150 SMS, отчёты дедупликации
-data/interim/car_enrichment/   кандидаты и манифест изображений
-data/processed/images_new_v1/  54 изображения ручного пополнения
-data/annotations/              согласованная разметка по этапам
-docs/                          codebook разметки
-labeling/label_studio/         конфигурации и задачи Label Studio
-labeling/exports/              независимые выгрузки: pilot/, repeat/, main/
-labeling/resolution/           решения сверки; repeat/ и main/ для следующих этапов
-labeling/screenshots/          снимки интерфейса разметки
-notebooks/                     01, 04 — EDA; 02, 05 — состав пополнения; 07 — анализ разметки
-                               03, 06 — обучение SMS и Cars
-reports/tables/, reports/figures/  результаты EDA
-reports/agreement/             результаты согласия по этапам
-frame203-review/               локальное приложение сверки
-src/                           скрипты
-```
-
-Выгрузки именуются `<A|B>_<sms|cars>.json`: A — Якунченков К. А., B — Графов Г. П.
-
-## Окружение
-
-Python 3.12.
-
-```
-python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
-```
-
-Label Studio устанавливается в отдельное окружение: `pip install label-studio`.
+Независимый пилот в Label Studio охватывает 60 SMS и 30 кадров. Для 90 SMS и 24 кадров проверялась предразметка. Согласие рассчитано только по пилоту. В SMS использовано 3 879 новых сообщений и 1 292 лексические аугментации на фолд. Для Cars из 4 658 генераций SD-Turbo технический отбор прошла 4 091. Рамки предложены YOLO26n с готовыми весами. Для экспериментов модель создавалась из YAML со случайной инициализацией.
 
 ## Воспроизведение
 
-| Этап | Команда | Результат |
-|---|---|---|
-| Пополнение SMS | `python src/build_sms_enrichment.py` | `data/interim/sms_enrichment/` |
-| Поиск изображений | `python src/build_car_enrichment.py`, затем `python src/build_car_enrichment.py 2` | `data/interim/car_enrichment/candidates.csv` |
-| Контактные листы | `python src/contact_sheet.py <начало> <конец> <файл.jpg>` | лист миниатюр кандидатов |
-| Утверждение набора, задачи разметки | `python src/finalize_enrichment.py` | манифесты, `data/processed/images_new_v1/`, `labeling/label_studio/import_*.csv` |
-| Проверка выгрузки | `python src/check_exports.py <sms\|cars> <выгрузка.json> --set <pilot\|repeat\|main>` | отчёт об ошибках |
-| Согласие аннотаторов | `python src/agreement.py <sms\|cars> --a <A.json> --b <B.json> --set <pilot\|repeat\|main>` | `reports/agreement/`, `labeling/resolution/` |
-| Итоговая разметка | `python src/build_gold.py <sms\|cars> --tag <pilot\|repeat\|main>` | `data/annotations/` |
+Для чтения результатов достаточно файлов репозитория и ноутбуков 06 и 08. В каталоге work/december/training_from_scratch хранятся таблицы SMS и результаты запусков Cars. Итоговые метрики теста находятся в runs/fold*/heldout_metrics.json. Файлы results.csv содержат показатели обучения и валидации.
 
-Архив содержит исходный UCI и таблицы Open Images для ноутбуков 01 и 04. Для повторного запуска скриптов сбора см. `DATA_README.txt` в архиве. Результат поиска изображений зависит от даты запроса; набор, использованный в работе, зафиксирован в `data/interim/car_enrichment/candidates.csv`. Seed — 42.
+Базовое окружение — Python 3.12, pandas, NumPy, SciPy, scikit-learn, Matplotlib, Pillow, psutil и Jupyter. Для обучения Cars применялись Python 3.11, PyTorch с CUDA и Ultralytics 8.4.230. Для FID и проекций необходим pytorch-fid. Label Studio устанавливается отдельно.
 
-## Этапы ручной разметки
+Распаковать архив исходных таблиц и пилота в корень репозитория с сохранением относительных путей. В каталоге data/raw используются sms и openimages, для исходных копий также поддерживаются uci и oi в скрипте подготовки. В data/interim хранятся манифесты, в data/processed/images_new_v1 — дополнительные фотографии, в data/annotations — сверенная разметка пилота. В labeling находятся конфигурации, задачи, выгрузки и результаты сверки.
 
-| Набор | `pilot` | `repeat` | `main` |
-|---|---|---|---|
-| SMS | 60 сообщений, пороги выполнены | — | 90 сообщений |
-| Cars | 30 изображений, пороги не выполнены | 10 новых для обоих аннотаторов | 14 оставшихся из `import_images_main.csv` после повторного пилота |
+```powershell
+python -m pip install -r requirements.txt
+$base = "work/december/training_from_scratch"
+python src/prepare_training.py --out $base --dashboard-decisions "$base/dashboard_snapshot.json"
+python src/generate_sms_synthetic.py --prepared $base --out work/december/synthetic/sms_full
+```
 
-Исходный список 24 изображений — `import_images_main.csv`. Для повторного пилота используется `import_images_repeat.csv` (10 изображений, представлены все пять страт; четыре кадра с плотным трафиком). Для основной разметки используется `import_images_main_remaining.csv` (14 изображений). Выгрузки хранятся в каталогах этапов; отчёты и таблицы сверки `repeat` и `main` записываются в одноимённые подкаталоги. Независимые метрики рассчитываются до сверки.
+| Ноутбук | Предмет анализа |
+|---|---|
+| [01](notebooks/01_sms_eda.ipynb), [04](notebooks/04_cars_eda.ipynb) | Исходные данные и предварительные разбиения |
+| [02](notebooks/02_sms_enrichment.ipynb), [05](notebooks/05_cars_enrichment.ipynb) | Состав реального пополнения и источники |
+| [07](notebooks/07_annotation_agreement.ipynb) | Пилотная разметка и согласие |
+| [03](notebooks/03_sms_training.ipynb) | Классификация, перплексия, опечатки, сходимость |
+| [06](notebooks/06_cars_training.ipynb) | Проверка 35 запусков, повторное обучение по параметрам |
+| [08](notebooks/08_results_summary.ipynb) | Сравнение, интервалы, проверка прогнозов и FID |
 
-В пилотном gold: 59 SMS (одна запись исключена по § 9.2 codebook v1.2), 115 рамок на 30 изображениях. Gold пилота Cars — результат сверки; он не подтверждает выполнение порогов согласия. При сборке обучающего набора исключаются рамки `depiction` и кадры с неразделимыми группами `group_of`.
+В 03 повторное обучение включается параметром RERUN, в 06 — RUN_TRAINING. Новые запуски сохраняются в work/reproduction. Для получения Open Images по идентификаторам используется src/materialize_cars.py. Для вариантов с синтетикой необходим каталог work/december/synthetic/cars_fold1/images с файлами из cars_candidates.csv. В репозитории есть манифест, отдельный архив этих фотографий в папке сдачи отсутствует.
 
-## Обучение
+Для пересчёта FID и проекций требуется набор yolo_full_fold1_S в work/december/training_from_scratch. Последовательность расчёта — src/compute_fid.py, src/embed_cars.py, src/plot_tsne_cars.py. Графики и таблицы сохранены в reports. Методика первоначальной подготовки и передачи в [протоколе](docs/08_december_preparation.md) и [материалах передачи](docs/09_handoff.md) отражает состояние до обучения Cars.
 
-Эксперименты запускаются с нуля. SMS — TF-IDF и логистическая регрессия. Cars — YOLO26n из архитектуры YAML со случайной инициализацией. Входы и команды описаны в [протоколе экспериментов](docs/08_december_preparation.md).
-
-## Использование языковых моделей
-
-При подготовке работы использовалась языковая модель Claude (Anthropic). Протокол взаимодействия приводится в отчёте.
+Отчёт собирается из каталога report командой `tectonic main.tex` или двумя проходами XeLaTeX. Внешние рисунки находятся в reports/figures.

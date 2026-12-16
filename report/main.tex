@@ -1,0 +1,43 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Liberation Serif}}
+\usepackage[russian]{babel}
+\usepackage[left=30mm,right=15mm,top=20mm,bottom=20mm,footskip=11mm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,caption,titlesec,tabularx,lastpage,setspace,indentfirst,float}
+\usepackage[hidelinks,unicode]{hyperref}
+\onehalfspacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\contentsname}{СОДЕРЖАНИЕ}
+\addto\captionsrussian{\renewcommand{\contentsname}{СОДЕРЖАНИЕ}\renewcommand{\figurename}{Рисунок}}
+\titleformat{\section}{\normalfont\bfseries\normalsize}{\thesection}{1em}{}
+\titleformat{name=\section,numberless}{\centering\normalfont\bfseries\normalsize}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\bfseries\normalsize}{\thesubsection}{1em}{}
+\titlespacing*{\section}{1.25cm}{0pt}{13pt}
+\titlespacing*{\subsection}{1.25cm}{10pt}{6pt}
+\DeclareCaptionLabelSeparator{dashrus}{~---~}
+\captionsetup{labelsep=dashrus,font=normalsize}
+\captionsetup[table]{justification=raggedright,singlelinecheck=false,position=top}
+\captionsetup[figure]{justification=centering}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.22}
+\newcommand{\struct}[1]{\clearpage\phantomsection\section*{#1}\addcontentsline{toc}{section}{#1}}
+\newcommand{\chapterpart}[1]{\clearpage\section{#1}}
+\newcommand{\pic}[3][.96]{\begin{figure}[H]\centering\includegraphics[width=#1\linewidth,height=.39\textheight,keepaspectratio]{#2}\caption{#3}\end{figure}}
+\newcommand{\tbl}[3]{\begin{table}[H]\caption{#1}\centering\begin{singlespace}\begin{tabular}{#2}\toprule #3\bottomrule\end{tabular}\end{singlespace}\end{table}}
+\newcommand{\app}[2]{\clearpage\phantomsection\addcontentsline{toc}{section}{Приложение #1. #2}\begin{center}\textbf{ПРИЛОЖЕНИЕ #1}\\\textbf{#2}\end{center}}
+\newcommand{\repo}{\href{https://github.com/Shadovv-Government/frame203/tree/annotation}{репозиторий frame203}}
+\newcommand{\journal}{\href{https://docs.google.com/spreadsheets/d/1wn3qrEvD4HWkhzXY1EhojdtxA9DBfmoZbLYiY-jBHgU/edit}{журнал учёта работ}}
+\begin{document}
+\input{sections/front}
+\input{sections/data}
+\input{sections/annotation}
+\input{sections/synthesis}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/conclusion}
+\input{sections/appendices}
+\end{document}
+
