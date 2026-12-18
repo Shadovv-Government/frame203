@@ -1,0 +1,19 @@
+{
+  "run": "fold1_full_R_S",
+  "weights": "work/december/training_from_scratch/runs/fold1_full_R_S/weights/best.pt",
+  "conf": 0.25,
+  "iou_match": 0.5,
+  "reeval": {
+    "mAP50": 0.7230859297020217,
+    "mAP50_95": 0.5596915507481723,
+    "historical_mAP50": 0.7230859297020217,
+    "historical_mAP50_95": 0.5596915507481723,
+    "abs_diff_mAP50_95": 0.0
+  },
+  "images": 1125,
+  "tp": 1532,
+  "fp": 406,
+  "fn": 711,
+  "precision": 0.7905056759545923,
+  "recall": 0.6830138207757468
+}
