@@ -1,5 +1,18 @@
 # Сравнение способов обогащения данных
 
+## Карта проекта
+
+- `src/` — скрипты по папкам (см. `src/README.md`)
+- `notebooks/` — ноутбуки 01–08
+- `docs/` — кодбук, реестры, архив
+- `tools/review_app/` — приложение для проверки разметки
+- `labeling/` — конфиги Label Studio, экспорты, скриншоты
+- `report/` — LaTeX курсовой; `reports/` — таблицы и графики
+- `work/` — рабочие данные, веса и результаты запусков (тяжёлое вне git)
+
+Обучение моделей отключено по умолчанию (флаг `--allow-training`).
+
+
 Курсовая работа по дисциплине «Фреймворки Python для анализа данных». МАИ, институт № 8, группа 203. Якунченков Кирилл Андреевич, Графов Григорий Павлович.
 
 [Отчёт](report/main.pdf) · [Исходный текст](report/main.tex) · [Журнал](https://docs.google.com/spreadsheets/d/1wn3qrEvD4HWkhzXY1EhojdtxA9DBfmoZbLYiY-jBHgU/edit) · [Кодбук](docs/03_codebook_v1.3.pdf) · [Сводные результаты](notebooks/08_results_summary.ipynb)
@@ -19,7 +32,7 @@
 
 Порядок: 01 и 04 (исходные данные), 02 и 05 (пополнение), 07 (согласие аннотаторов), 03 и 06 (обучение), 08 (сводка).
 
-Модели Cars: YOLO26n из `yolo26n.yaml`, случайная инициализация, 30 эпох, AdamW, `imgsz=640`, `batch=8`, `seed = 42 + номер фолда`. Веса `best.pt` и `last.pt` всех 35 запусков хранятся только на компьютере автора, контрольные суммы приведены в [docs/artifacts_sha256.csv](docs/artifacts_sha256.csv). Предсказания по ним: `python src/predict_cars_examples.py --run fold1_full_R_S --verify` (только оценка, без обучения). SMS-пайплайн не сохранялся, поэтому предсказание на новом сообщении недоступно.
+Модели Cars: YOLO26n из `yolo26n.yaml`, случайная инициализация, 30 эпох, AdamW, `imgsz=640`, `batch=8`, `seed = 42 + номер фолда`. Веса `best.pt` и `last.pt` всех 35 запусков хранятся только на компьютере автора, контрольные суммы приведены в [docs/artifacts_sha256.csv](docs/artifacts_sha256.csv). Предсказания по ним: `python src/inference/predict_cars_examples.py --run fold1_full_R_S --verify` (только оценка, без обучения). SMS-пайплайн не сохранялся, поэтому предсказание на новом сообщении недоступно.
 
 Ограничения: FID и проекции Cars рассчитаны только для fold 1; синтетика Cars общая для всех фолдов и не проверялась человеком; независимо двумя аннотаторами размечены только 60 SMS и 30 кадров пилота; обучающие выборки фолдов пересекаются, поэтому интервалы описательные. Запуск `fold1_small_R_H` остановлен на 15 из 30 эпох правилом `patience=10`.
 
@@ -61,8 +74,8 @@
 ```powershell
 python -m pip install -r requirements.txt
 $base = "work/december/training_from_scratch"
-python src/prepare_training.py --out $base --dashboard-decisions "$base/dashboard_snapshot.json"
-python src/generate_sms_synthetic.py --prepared $base --out work/december/synthetic/sms_full
+python src/data/prepare_training.py --out $base --dashboard-decisions "$base/dashboard_snapshot.json"
+python src/synthetic/generate_sms_synthetic.py --prepared $base --out work/december/synthetic/sms_full
 ```
 
 | Ноутбук | Предмет анализа |
@@ -74,8 +87,8 @@ python src/generate_sms_synthetic.py --prepared $base --out work/december/synthe
 | [06](notebooks/06_cars_training.ipynb) | Проверка 35 запусков, повторное обучение по параметрам |
 | [08](notebooks/08_results_summary.ipynb) | Сравнение, интервалы, проверка прогнозов и FID |
 
-В 03 повторное обучение включается параметром RERUN, в 06 — RUN_TRAINING. Новые запуски сохраняются в work/reproduction. Для получения Open Images по идентификаторам используется src/materialize_cars.py. Для вариантов с синтетикой необходим каталог work/december/synthetic/cars_fold1/images с файлами из cars_candidates.csv. В репозитории есть манифест, отдельный архив этих фотографий в папке сдачи отсутствует.
+В 03 повторное обучение включается параметром RERUN, в 06 — RUN_TRAINING. Новые запуски сохраняются в work/reproduction. Для получения Open Images по идентификаторам используется src/data/materialize_cars.py. Для вариантов с синтетикой необходим каталог work/december/synthetic/cars_fold1/images с файлами из cars_candidates.csv. В репозитории есть манифест, отдельный архив этих фотографий в папке сдачи отсутствует.
 
-Для пересчёта FID и проекций требуется набор yolo_full_fold1_S в work/december/training_from_scratch. Последовательность расчёта — src/compute_fid.py, src/embed_cars.py, src/plot_tsne_cars.py. Графики и таблицы сохранены в reports. Методика первоначальной подготовки и передачи в [протоколе](docs/08_december_preparation.md) и [материалах передачи](docs/09_handoff.md) отражает состояние до обучения Cars.
+Для пересчёта FID и проекций требуется набор yolo_full_fold1_S в work/december/training_from_scratch. Последовательность расчёта — src/reports/compute_fid.py, src/reports/embed_cars.py, src/reports/plot_tsne_cars.py. Графики и таблицы сохранены в reports. Методика первоначальной подготовки и передачи в [протоколе](docs/_archive/08_december_preparation.md) и [материалах передачи](docs/_archive/09_handoff.md) отражает состояние до обучения Cars.
 
 Отчёт собирается из каталога report командой `tectonic main.tex` или двумя проходами XeLaTeX. Внешние рисунки находятся в reports/figures.
