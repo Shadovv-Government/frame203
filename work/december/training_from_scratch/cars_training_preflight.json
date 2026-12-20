@@ -1,0 +1,14 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "architecture": "yolo26n.yaml",
+  "pretrained": false,
+  "epochs": 1,
+  "imgsz": 640,
+  "batch": 8,
+  "train": 16,
+  "train_real_enrichment": 8,
+  "validation": 8,
+  "source_fold": 1,
+  "snapshot_sha256": "1dd427cb61a19440b9d5a5015babd1d2fb2978c444fd023a91f1a67876aa3dbe",
+  "purpose": "input_and_gpu_check"
+}

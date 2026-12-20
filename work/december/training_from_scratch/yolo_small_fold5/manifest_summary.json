@@ -1,0 +1,18 @@
+{
+  "fold": 5,
+  "mode": "small",
+  "original": {
+    "test": 886,
+    "validation": 794,
+    "train": 176
+  },
+  "enrichment": {
+    "human_train": 0,
+    "synthetic_train": 0
+  },
+  "materialized": {
+    "train": 176,
+    "validation": 794,
+    "test": 886
+  }
+}

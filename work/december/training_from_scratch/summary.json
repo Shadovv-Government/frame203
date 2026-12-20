@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "folds": 5,
+  "sms": {
+    "source_sms_after_exact_dedup": 5171,
+    "independent_gold": 59,
+    "human_review_of_predictions": 90,
+    "used_real_enrichment": 149,
+    "pending_dashboard": 0,
+    "small_R": 596
+  },
+  "cars": {
+    "source_car_images_candidate": 4658,
+    "source_boxes": 9142,
+    "human_images": 44,
+    "human_training_boxes": 337,
+    "small_R": 176,
+    "dashboard_decisions_saved": 24,
+    "dashboard_images_used": 18,
+    "pending_dashboard": 0,
+    "excluded_from_training": 10
+  },
+  "dashboard_snapshot": "work\\december\\training_from_scratch\\dashboard_snapshot.json",
+  "cars_source_images_downloaded_by_this_script": false
+}

@@ -1,0 +1,33 @@
+{
+  "pilot_gold_boxes": 115,
+  "pilot_gold_attrs": {
+    "truncated": 16,
+    "occluded": 66,
+    "depiction": 1,
+    "group_of": 4
+  },
+  "threshold_fit_on_pilot_only": {
+    "truncated_edge_px": [
+      4,
+      15,
+      15
+    ],
+    "occluded_foreground_fraction": [
+      0.2,
+      34,
+      33
+    ]
+  },
+  "new_proposal_boxes": 460,
+  "new_proposed_attrs": {
+    "occluded": 238,
+    "truncated": 44,
+    "group_of": 1,
+    "depiction": 0,
+    "inside": 0
+  },
+  "photos": 24,
+  "added_boxes": 44,
+  "removed_old_proposals": 9,
+  "not_human_reviewed": true
+}
