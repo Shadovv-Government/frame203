@@ -1,33 +1,19 @@
 # FRAME — совместная сверка разметки
 
-## Установка
-
-Распакуйте **содержимое этой папки** в корень вашего репозитория: рядом с существующими `src`, `data`, `labeling`. В архиве только новые файлы приложения. Исходные скрипты, фотографии, JSON и готовые решения не включены и не заменяются.
-
-```text
-ваш-проект/
-├── START_REVIEW.cmd
-├── README_REVIEW.md
-└── src/
-    ├── review_app.py
-    └── review_ui/
-        ├── review.html
-        ├── style.css
-        └── app.js
-```
-
 ## Запуск
 
-Дважды нажмите `START_REVIEW.cmd` или выполните из корня проекта:
+Приложение уже лежит в `tools/review_app/`. Ничего копировать в корень проекта не нужно.
+
+Из корня репозитория запустите `tools\review_app\START_REVIEW.cmd` или выполните:
 
 ```powershell
-python src/review_app.py
+python tools/review_app/src/review_app.py
 ```
 
-Для существующего виртуального окружения:
+Для существующего виртуального окружения в корне проекта:
 
 ```powershell
-.\.venv\Scripts\python.exe src/review_app.py
+.\.venv\Scripts\python.exe tools/review_app/src/review_app.py
 ```
 
 Нужен Python 3.10+. Дополнительные пакеты и Streamlit не нужны: сервер раздаёт только статический интерфейс. Если порт занят, добавьте `--port 8766`.
