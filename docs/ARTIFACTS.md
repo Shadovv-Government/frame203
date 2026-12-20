@@ -1,39 +1,41 @@
-# Данные и результаты
+# Артефакты проекта: где лежат и как проверить
 
-[Реестр запусков](experiment_registry.csv) содержит 35 опытов SMS и 35 опытов Cars. Пути заданы от корня проекта. Базовый каталог — `work/december/training_from_scratch`. Контрольные суммы описывают файлы на момент регистрации. Наличие строки в [реестре весов](artifacts_sha256.csv) не означает наличие файла у получателя.
+Состояние на 18.12.2026. Все файлы относятся к уже выполненным экспериментам. Ничего из перечисленного не пересоздавалось и не переобучалось.
 
-## Файлы в Git
+## Реестр
 
-| Материал | Путь относительно базового каталога |
-|---|---|
-| Реальные SMS и разбиения | `sms_original.csv`, `sms_verified_pool.csv`, `sms_folds.csv` |
-| Сходимость, метрики, прогнозы SMS | `sms_convergence.csv`, `sms_experiments.csv`, `sms_oof_predictions.csv` |
-| Исходные и проверенные рамки | `cars_openimages_boxes.csv`, `cars_verified_boxes.csv` |
-| Разбиения и состав Cars | `cars_folds.csv`, `yolo_*/manifest_summary.json` |
-| Параметры, обучение, независимый тест Cars | `runs/fold*_*/args.yaml`, `results.csv`, `heldout_metrics.json` |
+| Артефакт | Где лежит | Хранение | Проверка |
+|---|---|---|---|
+| Метрики теста Cars (35 запусков) | `work/december/training_from_scratch/runs/fold*_*/heldout_metrics.json` | Git | `docs/experiment_registry.csv` собран из них скриптом `src/build_artifact_registry.py` |
+| Журналы обучения Cars | `.../runs/fold*_*/results.csv`, `args.yaml` | Git | число строк `results.csv` равно `completed_epochs` (проверяет ноутбук 06) |
+| Метрики SMS (35 запусков) | `work/december/training_from_scratch/sms_experiments.csv` | Git | ноутбук 08 пересчитывает F1 из `sms_oof_predictions.csv` |
+| Прогнозы SMS по фолдам | `.../sms_oof_predictions.csv` | Git | совпадение с `sms_experiments.csv` (ячейка проверки в ноутбуке 08) |
+| Веса YOLO `best.pt`, `last.pt` (по 35) | `work/december/training_from_scratch/runs/fold*_*/weights/` | только компьютер автора, в Git и на Диске нет | SHA-256 в `docs/artifacts_sha256.csv` (71 строка) |
+| Копия весов | папка `КУРСАЧ ФРЕЙМ_artifacts_backup/yolo_runs/` рядом с проектом | только компьютер автора | хеши копий сверены с оригиналами при копировании |
+| Детектор для предразметки | `work/december/weights/yolo26n.pt` | только компьютер автора | SHA-256 в `docs/artifacts_sha256.csv` |
+| SMS-пайплайн (TF-IDF + логистическая регрессия) | не найден | нигде | эксперимент не сохранял обученные пайплайны. Проверено: код, проект, `work/december`, Google Диск |
+| Эмбеддинги Inception, fold 1 | `reports/tables/cars_inception_embeddings_fold1.npz` (38,9 МБ) | только компьютер автора, не в коммите | создаёт `src/embed_cars.py`, график строит `src/plot_tsne_cars.py` |
+| Манифест синтетики Cars | `work/december/synthetic/cars_fold1/cars_candidates.csv` | Git | 4 658 строк, 4 091 принято, модель `stabilityai/sd-turbo`, 60 запросов |
+| Изображения синтетики Cars | `work/december/synthetic/cars_fold1/images` | не проверялось в Git; на Диске в папке передачи не найдены | нужны для повторного обучения вариантов с S |
+| Синтетика SMS | `work/december/synthetic/sms_full/sms_synthetic.csv` (5,9 МБ) | только компьютер автора | нужна ноутбуку 03; в Git отсутствует |
+| Colab-ноутбук синтетики | `work/december/synthetic/FRAME203_Synthetic_Colab.ipynb` и `frame203_synthetic_colab.zip` | только компьютер автора | поиск токенов и ключей совпадений не дал; в репозиторий не включён |
+| Фото Open Images | `work/december/training/cars_openimages_cache` (4 658 файлов) | только компьютер автора, восстанавливаются `src/materialize_cars.py` | архивы фото на Google Диске в папке передачи |
+| Архив результатов, Label Studio | Google Диск, папка «frame203 — передача Григорию — 08.12.2026» | Диск | `01b_frame203_december_results.zip`, `02_frame203_label_studio.zip`, `03_openimages_photos_01…06.zip` |
+| Журнал работ и источники | Google Таблица (ссылка в README), листы «Журнал» и «Источники» | Диск | 45 и 19 строк |
 
-Исходные выгрузки пилота размещены в [human_pilot](../work/december/human_pilot), проверенные предложения — в [reviewed](../work/december/reviewed). [Манифест Cars](../work/december/synthetic/cars_fold1/cars_candidates.csv) содержит 4 658 записей с запросами, seed, рамками и статусами. Значение accepted совпадает с technical_candidate во всех строках. Предоставленные таблицы до и после отбора идентичны. Процедура переноса статусов отдельно не зафиксирована.
+## Как проверить веса
 
-## Внешние материалы
+```powershell
+python -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" work/december/training_from_scratch/runs/fold1_full_R_S/weights/best.pt
+```
 
-[Исходные таблицы и пилот](https://drive.google.com/file/d/1hob2zzeKdkTNSeZA5WCQ0TzLKObkU0lu/view) доступны по ссылке. Декабрьский архив 01b имеет ограниченный доступ. Его содержимое не требуется для просмотра сохранённых результатов.
+Сравнить со столбцом `best_sha256` в `docs/experiment_registry.csv`. Либо в ноутбуке 06 включить `VERIFY_HASHES = True`.
 
-Для сверки с текущей версией используются только входные данные архивов. Старые копии кода и результатов не должны заменять версию проекта. В декабрьском архиве синтетические SMS находятся в `work/december/synthetic/sms_full/sms_synthetic.csv`.
+## Повторная оценка сохранённых весов
 
-Два локальных архива имеют пути относительно корня проекта. Их можно распаковать в чистую копию этой версии. В действующей копии следует сохранить имеющиеся результаты и пропускать совпадающие файлы.
+`src/predict_cars_examples.py --run fold1_full_R_S --verify` загружает `best.pt` и оценивает его на неизменном тесте без обучения. Результат 18.12.2026 для `fold1_full_R_S`: mAP50 и mAP50–95 совпали с `heldout_metrics.json` с точностью до последнего знака (0,7231 и 0,5597, разница 0,0). Это отдельный расчёт, исторические метрики он не заменяет.
 
-| Архив | Состав |
-|---|---|
-| `frame203-inputs.zip` | Исходные таблицы и манифесты, реальные дополнения, синтетические SMS и 4 658 JPEG Cars, пять файлов весов, признаки Inception, прогнозы для парной оценки |
-| `frame203-real-test-fold1.zip` | 1 125 реальных JPEG в `work/december/training_from_scratch/yolo_full_fold1/images/test` для повторной оценки двух моделей |
+## Чего нет и что это значит
 
-Для обучения на полном наборе требуются и остальные реальные фотографии Open Images. Исходные адреса приведены в `cars_openimages_index.csv`. Локальные архивы проверки не заменяют полный набор исходных фото.
-
-## Границы проверки
-
-- Из 71 записи SHA-256 по файлам проверены пять. Это `yolo26n.pt` для предразметки и пары `best.pt`, `last.pt` для `fold1_full_R` и `fold1_full_R_S`. Для остальных 33 опытов доступны журналы и хеши.
-- В [парной проверке](../reports/tables/cars_paired_test.csv) использованы обе лучшие модели первого фолда. Для каждой совпали mAP50 и mAP50–95 с точностью до 0,000001. [Срезы](../reports/tables/cars_recall_slices.csv) вычислены при фиксированном пороге уверенности 0,25.
-- Обученные векторизаторы и классификаторы SMS не сохранены. По исходным прогнозам можно проверить решение на каждом тестовом сообщении. Применить историческую модель к новому тексту нельзя.
-- Признаки в `reports/tables/cars_inception_embeddings_fold1.npz` относятся к проекции первого разбиения. Для расчёта FID использовалась иная подвыборка синтетики. [Контроль](../reports/tables/cars_feature_check.csv) отделён от [исходного расчёта](../reports/tables/cars_fid.csv).
-
-[Команды проверки](../src/README.md)
+- Предсказание SMS на новом сообщении исторической моделью невозможно, пайплайн не сохранялся. Новая модель не заменяет историческую.
+- Для остальных 34 запусков Cars веса сохранены, но примеры предсказаний построены только для одного.

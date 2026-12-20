@@ -35,8 +35,3 @@ labeling/resolution/backups/
 /labeling/resolution/
 /reports/agreement/**/*_items.csv
 /reports/agreement/**/*_disagreements.csv
-
-# Веса и признаки (хранятся вне git)
-*.pt
-*.npz
-yolo_cuda/
