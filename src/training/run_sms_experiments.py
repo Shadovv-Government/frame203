@@ -1,9 +1,9 @@
 """Run both SMS experiments on saved folds and a validated synthetic input."""
-import sys as _s, pathlib as _p; _s.path[:0] = [str(_d) for _d in _p.Path(__file__).resolve().parent.parent.iterdir() if _d.is_dir() and not _d.name.startswith('_')]
+import sys
+from pathlib import Path
 import argparse
 import random
 import re
-from pathlib import Path
 import time
 import warnings
 from threading import Event, Thread
@@ -16,6 +16,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.metrics import accuracy_score, f1_score, log_loss, recall_score
 from sklearn.pipeline import make_pipeline
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'data'))
 from prepare_training import ROOT, SEED, template
 
 def synthetic_pool(path, fold, raw, original_train):
@@ -126,7 +127,10 @@ def main():
     p.add_argument("--expected-full-synthetic",type=int,help="Проверить точный объём S в каждом фолде")
     p.add_argument("--out",type=Path,help="Каталог результатов, по умолчанию --prepared")
     p.add_argument("--diagnostics",action="store_true",help="Сохранить прогнозы для интервалов и кривые сходимости")
+    p.add_argument("--allow-training", action="store_true", help="Разрешить новый запуск обучения")
     a=p.parse_args()
+    if not a.allow_training:
+        p.error("Обучение отключено. Для запуска требуется --allow-training.")
     base=a.prepared
     src=pd.read_csv(base/"sms_original.csv",dtype={"id":str})
     folds=pd.read_csv(base/"sms_folds.csv",dtype={"id":str})
@@ -183,9 +187,5 @@ def main():
     summary.to_csv(output/"sms_experiments_summary.csv")
     print(summary["macro_f1"])
 
-if __name__=="__main__":
-    import sys
-    if "--allow-training" not in sys.argv:
-        raise SystemExit("Обучение отключено по умолчанию. Для явного запуска добавьте --allow-training.")
-    sys.argv.remove("--allow-training")
+if __name__ == "__main__":
     main()

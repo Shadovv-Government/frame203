@@ -1,3 +1,12 @@
-# report
+# Отчёт
 
-LaTeX-исходники курсовой: `main.tex`, `sections/`, `figures/` (рисунки, подключённые в текст), `main.pdf` — собранная версия. Часть картинок в `figures/` дублирует `reports/figures` и `labeling/screenshots`, но нужна сборке PDF.
+[PDF](main.pdf) · [Главный файл LaTeX](main.tex) · [Разделы](sections)
+
+Сборка из корня проекта с Tectonic и шрифтом Times New Roman.
+
+```powershell
+tectonic report/main.tex
+tectonic docs/03_codebook_v1.3.tex
+```
+
+Иллюстрации загружаются из `report/figures` и `reports/figures`. Нумерация страниц, таблиц и рисунков формируется при сборке.

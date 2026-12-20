@@ -27,9 +27,11 @@ fig.suptitle('Cars, фолд 1: признаки Inception-v3 реальных �
 fig.tight_layout()
 fig.savefig(ROOT / 'reports' / 'figures' / 'cars_real_vs_synthetic_embeddings.png', dpi=160)
 
+from sklearn.pipeline import make_pipeline
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import cross_val_score
-acc = cross_val_score(LogisticRegression(max_iter=2000), Z50, y, cv=5, scoring='roc_auc')
+model = make_pipeline(PCA(n_components=50, random_state=43), LogisticRegression(max_iter=2000))
+acc = cross_val_score(model, X, y, cv=5, scoring='roc_auc')
 print('AUC real-vs-synthetic classifier (PCA50, 5-fold):', acc.round(3), acc.mean().round(3))
 Cm, Sm = R.mean(0), S.mean(0)
 print('centroid dist', float(np.linalg.norm(Cm - Sm)))

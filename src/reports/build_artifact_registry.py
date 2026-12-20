@@ -4,7 +4,7 @@
 manifest_summary.json, sms_experiments.csv), считает SHA-256 весов YOLO, копирует
 их в резервную папку рядом с проектом (если указан --backup) и пишет:
   docs/experiment_registry.csv   одна строка = один запуск (Cars и SMS)
-  docs/artifacts_sha256.csv      контрольные суммы всех найденных весов
+  docs/artifacts_sha256.csv      контрольные суммы доступных весов и ранее зафиксированные записи
 """
 import sys as _s, pathlib as _p; _s.path[:0] = [str(_d) for _d in _p.Path(__file__).resolve().parent.parent.iterdir() if _d.is_dir() and not _d.name.startswith('_')]
 import argparse
@@ -85,9 +85,18 @@ def cars_rows(backup: Path | None):
 def sms_rows():
     import pandas as pd
     df = pd.read_csv(BASE / "sms_experiments.csv")
+    splits = pd.read_csv(BASE / "sms_folds.csv")
+    extra = len(pd.read_csv(BASE / "sms_verified_pool.csv"))
     rows = []
     for r in df.itertuples():
+        tr = splits.query("fold == @r.fold and role == 'train'")
+        nr = int(tr.small_train.sum()) if r.variant.startswith("small") else len(tr)
+        nh = extra if "+H" in r.variant else 0
+        ns = int(r.train - nr - nh)
+        assert ns >= 0 and bool(ns) == ("+S" in r.variant)
         rows.append({
+            "n_original_train": nr, "n_human_added": nh, "n_synthetic_added": ns,
+            "software": "scikit-learn 1.9.1 (environment lock)",
             "task": "sms", "run_id": f"fold{r.fold}_{r.variant}", "variant": r.variant,
             "fold": r.fold, "seed": r.seed, "n_train_total": r.train, "n_test": r.test,
             "model": "TfidfVectorizer(char 3-5) + LogisticRegression(max_iter=1000, balanced)",
@@ -111,7 +120,7 @@ def write_csv(path: Path, rows):
                 keys.append(k)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.DictWriter(f, fieldnames=keys)
+        w = csv.DictWriter(f, fieldnames=keys, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -126,6 +135,28 @@ if __name__ == "__main__":
     if extra.is_file():
         sums.append({"run": "prelabel_detector", "file": "yolo26n.pt", "path": rel(extra),
                      "bytes": extra.stat().st_size, "sha256": sha256(extra), "backup": ""})
+    # Отсутствие файла на этой машине не отменяет сохранённый результат.
+    index = ROOT / "docs" / "artifacts_sha256.csv"
+    saved = {}
+    if index.exists():
+        with index.open(encoding="utf-8-sig", newline="") as stream:
+            for row in csv.DictReader(stream):
+                saved[(row["run"],row["file"])] = row
+    for row in sums:
+        key = row["run"], row["file"]
+        if key in saved and saved[key]["sha256"] != row["sha256"]:
+            raise ValueError(f"Контрольная сумма изменилась: {key}")
+        saved[key] = row
+    sums = list(saved.values())
+    for item in sums:
+        item.pop("backup", None)
+    for row in cars:
+        for kind in ("best","last"):
+            prior = saved.get((row["run_id"], kind + ".pt"))
+            if prior:
+                row[kind + "_pt"] = prior["path"]
+                if kind == "best":
+                    row["best_sha256"] = prior["sha256"]
     write_csv(ROOT / "docs" / "experiment_registry.csv", cars + sms)
     write_csv(ROOT / "docs" / "artifacts_sha256.csv", sums)
-    print("cars runs:", len(cars), "sms runs:", len(sms), "weights hashed:", len(sums))
+    print("cars runs:", len(cars), "sms runs:", len(sms), "hash records:", len(sums))

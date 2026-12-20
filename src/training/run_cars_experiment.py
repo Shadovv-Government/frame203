@@ -1,25 +1,23 @@
 """Train/evaluate one prepared Cars variant with a fixed common configuration."""
-import sys as _s, pathlib as _p; _s.path[:0] = [str(_d) for _d in _p.Path(__file__).resolve().parent.parent.iterdir() if _d.is_dir() and not _d.name.startswith('_')]
+import sys
+from pathlib import Path
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import shutil
 from tempfile import TemporaryDirectory
 import time
 import psutil
-import torch
-import ultralytics
 from PIL import Image, ImageFilter, ImageOps
-from ultralytics.data.utils import check_det_dataset
-from ultralytics.utils.torch_utils import init_seeds
-from ultralytics import YOLO
-from prepare_scibox import ROOT
 
-ARCHITECTURE="yolo26n.yaml"
+ROOT = Path(__file__).resolve().parents[2]
+ARCHITECTURE = "yolo26n.yaml"
+VARIANTS = ("small_R", "small_R_H", "small_R_S", "small_R_H_S",
+            "small_R_S_eq", "full_R", "full_R_S", "smoke")
 
-VARIANTS=("small_R","small_R_H","small_R_S","small_R_H_S","small_R_S_eq","full_R","full_R_S","smoke")
+
 def evaluate_blur(model, data, dest, cfg):
+    from ultralytics.data.utils import check_det_dataset
     dataset = check_det_dataset(str(data), autodownload=False)
     test = Path(dataset["test"])
     labels = test.parent.parent / "labels" / test.name
@@ -49,7 +47,14 @@ def main():
     p.add_argument("--fold",type=int,choices=range(1,6),default=1)
     p.add_argument("--device",default="0")
     p.add_argument("--project",type=Path,default=ROOT/"work/december/training/runs_from_scratch")
+    p.add_argument("--allow-training", action="store_true", help="Разрешить новый запуск обучения")
     a=p.parse_args()
+    if not a.allow_training:
+        p.error("Обучение отключено. Для запуска требуется --allow-training.")
+    import torch
+    import ultralytics
+    from ultralytics import YOLO
+    from ultralytics.utils.torch_utils import init_seeds
     data=a.data.resolve(strict=True)
     small_test=a.variant=="smoke"
     manifest=data.with_name("manifest_summary.json")
@@ -98,9 +103,5 @@ def main():
     (dest/"heldout_metrics.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     print(dest/"heldout_metrics.json")
 
-if __name__=="__main__":
-    import sys
-    if "--allow-training" not in sys.argv:
-        raise SystemExit("Обучение отключено по умолчанию. Для явного запуска добавьте --allow-training.")
-    sys.argv.remove("--allow-training")
+if __name__ == "__main__":
     main()
