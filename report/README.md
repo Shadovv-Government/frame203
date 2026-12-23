@@ -9,4 +9,4 @@ tectonic report/main.tex
 tectonic docs/03_codebook_v1.3.tex
 ```
 
-Иллюстрации загружаются из `report/figures` и `reports/figures`. Нумерация страниц, таблиц и рисунков формируется при сборке.
+Иллюстрации загружаются из `report/figures`, `reports/figures` и `labeling/screenshots`. Нумерация страниц, таблиц и рисунков формируется при сборке.

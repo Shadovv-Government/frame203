@@ -23,7 +23,7 @@
 | Реальное дополнение H | [02. Источники и отбор](notebooks/02_sms_enrichment.ipynb) | [05. Отбор кадров и рамок](notebooks/05_cars_enrichment.ipynb) |
 | Синтетика S | [Сценарии и аугментации](src/synthetic/generate_sms_synthetic.py) | [SD-Turbo и предразметка](src/synthetic/generate_colab.py) |
 
-[07. Согласие и сверка](notebooks/07_annotation_agreement.ipynb) · [Снимки Label Studio](labeling/screenshots) · [Все ноутбуки](notebooks/README.md)
+[07. Согласие и сверка](notebooks/07_annotation_agreement.ipynb) · [Снимки Label Studio](labeling/screenshots) · [Импорт пилота в SciBox](labeling/screenshots/scibox_pilot.png) · [Все ноутбуки](notebooks/README.md)
 
 Два участника независимо разметили 60 SMS и 30 кадров пилота. Для ещё 90 SMS и 24 кадров проверены предложения моделей. После сверки осталось 149 SMS и 54 кадра с 443 рамками. Исключение десяти кадров с группами оставило для обучения 44 кадра с 337 отдельными объектами.
 
@@ -43,7 +43,7 @@
 
 ## Материалы и данные
 
-[Архив исходных таблиц и пилота](https://drive.google.com/file/d/1hob2zzeKdkTNSeZA5WCQ0TzLKObkU0lu/view) · [Папка промежуточной сдачи](https://drive.google.com/drive/folders/1Jqkw4sQtOR8rJNyGxexAo2-O_xVQ8aFP) · [Снимки Label Studio](labeling/screenshots)
+[Архив исходных таблиц и пилота](https://drive.google.com/file/d/1hob2zzeKdkTNSeZA5WCQ0TzLKObkU0lu/view) · [Итоговые материалы](https://drive.google.com/drive/folders/1Jqkw4sQtOR8rJNyGxexAo2-O_xVQ8aFP) · [Снимки Label Studio](labeling/screenshots)
 
 | Источник | Объём | Лицензия |
 |---|---|---|
